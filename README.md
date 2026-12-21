@@ -4,6 +4,21 @@ Reproduce a reported Python bug twice, evaluate a source change against the same
 
 这是一个面向 Python 开源项目的本地验证工具。它把“有人提出了补丁”和“已经证明补丁有效”分开记录。每次实验都从指定提交建立独立 Git 工作树和虚拟环境，保留成功与失败的原始记录。是否向上游投稿，仍由贡献者依据项目规则决定。
 
+[五分钟验收](candidates/INDEX.md) · [实测与面试讲解](INTERVIEW_PLAYBOOK.md) · [新建案例和本地适配器](docs/REPLAY.md) · [实验记录](evidence/2026-12-21/funnel.json)
+
+## 一次实际运行
+
+2026 年 12 月 21 日，在七个仓库的 [245 个开放议题](evidence/2026-12-21/scan.json)中，57 个通过规则初筛。选取其中 10 个，加上人工补选的 5 个，逐一执行隔离实验。10 个稳定复现，8 个尝试修复，7 个进入审查，4 个通过。四份补丁已独立复核，重新从 GitHub 取回固定提交后再次导出的内容逐字节一致。
+
+| 通过的案例 | 新增测试 | 相关回归 | 验证的行为 |
+| --- | ---: | ---: | --- |
+| [pyexcel #258](cases/pyexcel-pyexcel-258/) | 5 | 167 | 合并工作表后保留列名、行名与 XLSX 表头，已向上游提交 [PR #329](https://github.com/pyexcel/pyexcel/pull/329) |
+| [MCP Python SDK #4151](cases/modelcontextprotocol-python-sdk-4151/) | 2 | 29 | 同步和异步提示函数返回 deque 时保留消息数量、角色及顺序 |
+| [Rich #4250](cases/textualize-rich-4250/) | 6 | 54 | 带缓冲的写操作返回接收的字符数 |
+| [Rich #4267](cases/textualize-rich-4267/) | 10 | 240 | 正确应用默认 emoji 变体，避免重复选择符 |
+
+也可以看一次[审查拒绝的实验](cases/tqdm-tqdm-1575/review.json)。原有回归全部通过，但固定三位小数会让尚未完成的任务显示相同的分子和分母。[20 组边界对照](evidence/2026-12-21/tqdm-comparison.json)记录了这一问题。
+
 ## 安装与试用
 
 需要 Python 3.11 或更高版本、Git 和 [uv](https://docs.astral.sh/uv/)。开发和实测使用 macOS。首次运行需要下载依赖。
@@ -14,11 +29,14 @@ cd oss-verified-hunter
 uv venv --python 3.12
 uv pip install -e '.[dev]'
 .venv/bin/verified-hunter --help
+.venv/bin/verified-hunter verify cases/textualize-rich-4250
 .venv/bin/verified-hunter harvest Textualize/rich --limit 10
 .venv/bin/python -m pytest -q
 ```
 
 采集结果保存在 `evidence/triage.json`，每次请求的时间、状态码和内容摘要在 `evidence/harvest/`。若只想核对单个报告，可用 `harvest --include https://github.com/pyexcel/pyexcel/issues/258`。报告文本只用于筛选，不会被当作命令执行。
+
+要体验一次失败后的自动重试，运行 `.venv/bin/verified-hunter verify cases/textualize-rich-4267`。第一轮新增测试还剩 3 项失败。程序退回固定提交，第二轮通过全部 10 项新增测试和 240 项回归。两版补丁与审查记录已随仓库提供。
 
 ## 四个步骤
 
@@ -51,4 +69,4 @@ Git 工作树和虚拟环境用于隔离版本及依赖。它们没有隔离文�
 
 ## 许可
 
-流水线代码采用 [MIT 许可](LICENSE)。
+流水线代码采用 [MIT 许可](LICENSE)。上游源码片段和实验补丁的许可见[第三方声明](THIRD_PARTY_NOTICES.md)。
