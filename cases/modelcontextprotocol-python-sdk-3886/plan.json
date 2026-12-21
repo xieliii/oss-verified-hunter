@@ -1,0 +1,44 @@
+{
+  "repo": "modelcontextprotocol/python-sdk",
+  "number": 3886,
+  "base": "159edd355ced5c9be0ae6f3b8a51981e71af9a8e",
+  "python": "3.12",
+  "test_path": "tests/server/mcpserver/test_issue_3886.py",
+  "failure": "assert None is not None",
+  "regression": [
+    "tests/server/mcpserver/test_func_metadata.py",
+    "tests/server/mcpserver/test_tool_manager.py"
+  ],
+  "checks": [
+    [
+      "ruff",
+      "check",
+      "."
+    ],
+    [
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    [
+      "pyright",
+      "--outputjson",
+      "src/mcp/server/mcpserver/utilities/func_metadata.py",
+      "tests/server/mcpserver/test_issue_3886.py"
+    ]
+  ],
+  "source_files": [
+    "src/mcp/server/mcpserver/utilities/func_metadata.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "sync",
+      "--frozen",
+      "--no-default-groups",
+      "--group",
+      "dev"
+    ]
+  ]
+}

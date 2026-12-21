@@ -1,0 +1,1458 @@
+{
+  "schema_version": 1,
+  "scan": "20261221T033335Z-4785c0b3",
+  "evaluated": 245,
+  "triage": {
+    "deferred": 5,
+    "eligible": 57,
+    "excluded": 183
+  },
+  "reasons": {
+    "docs_feature_or_discussion": 37,
+    "insufficient_reproduction_clues": 15,
+    "linked_open_pr": 36,
+    "local_example": 57,
+    "no_clear_defect": 82,
+    "outside_functional_scope": 13,
+    "unverified_issue_or_links": 5
+  },
+  "attempted": 15,
+  "selection": {
+    "eligible": 10,
+    "excluded": 5
+  },
+  "reproduced": 10,
+  "proposed": 8,
+  "reviewed": 7,
+  "outcomes": {
+    "accepted": 4,
+    "not_reproduced": 5,
+    "rejected": 4,
+    "reproduced": 2
+  },
+  "accepted_tests": {
+    "new": 23,
+    "upstream": 490
+  },
+  "experiments": [
+    {
+      "case": "astanin-python-tabulate-230",
+      "url": "https://github.com/astanin/python-tabulate/issues/230",
+      "base": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "started": "2026-12-21T06:41:21+00:00",
+      "finished": "2026-12-21T06:41:22+00:00",
+      "status": "not_reproduced",
+      "inputs": {
+        "plan.json": "8a16502552702e8873c53bf5782f92439372169e104a5436e916740f32336b7f",
+        "repro.py": "eda7c052e062e0b6ab7808218bbbc1dcdc0250f7a2cde2553579d8a6c71063de",
+        "requirements.txt": "7b2e92a830eb979f294dd01f7f0edabaf615f807dd4ff36dde489db7758feed3"
+      },
+      "trace_sha256": "f420e32400d8392f4f340679f1705af0c47bd2aa81d2c3ad3d845efde253f0b9",
+      "attempts": 0,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "16657b916c428ebea56697f63b68c63f4fef4762770c1dce0e1a2bd2bb112690",
+          "seconds": 0.075
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.075
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "b337c5e2010c2c7b8f2cb18f2e0d79a3ecc03bbb2268efacfa774e4b3aa362cc",
+          "seconds": 0.391
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.011
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "07e0839eab390d7722d6d8423b56a2e380daef980b64416f132448c4647333be",
+          "seconds": 0.02
+        },
+        "red-1": {
+          "returncode": 0,
+          "sha256": "c2ee12b8a0b114ba08d036692befd80317a3b4d3f5afe0c3792c69a47f8cb94e",
+          "seconds": 0.336,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "3fd946160315bcdec49a27baaebe3e50b7f21c6593078e36fe20f1eb5645ebe0"
+        }
+      },
+      "proposals": {},
+      "reviews": [],
+      "triage": "eligible"
+    },
+    {
+      "case": "astanin-python-tabulate-231",
+      "url": "https://github.com/astanin/python-tabulate/issues/231",
+      "base": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "started": "2026-12-21T06:41:21+00:00",
+      "finished": "2026-12-21T06:41:22+00:00",
+      "status": "not_reproduced",
+      "inputs": {
+        "plan.json": "8a59a53e41ba2e23cbed5ec3391fcfbc685ad53b705ea32f664d40f60cec47c3",
+        "repro.py": "c677e8003202012a20489a3a1cdfa5c93f01a2e7223e4b50a2af3b88312af202",
+        "requirements.txt": "7b2e92a830eb979f294dd01f7f0edabaf615f807dd4ff36dde489db7758feed3"
+      },
+      "trace_sha256": "35267542461487cfeb6e778784d51b9c6539b4f2a014b5144a22d5934adf219c",
+      "attempts": 0,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "16657b916c428ebea56697f63b68c63f4fef4762770c1dce0e1a2bd2bb112690",
+          "seconds": 0.07
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.072
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "0ced259a3cf25272b1024ad9ae07f0703f28a14a7bac5f166e6d5f4c81f95149",
+          "seconds": 0.385
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.011
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "ad046d344945faf903f190bdc38f1f67a08be79fe64db1592e86663683d7af41",
+          "seconds": 0.022
+        },
+        "red-1": {
+          "returncode": 0,
+          "sha256": "522f563f172b83748a6730c48f76c18fde12ff3de52ba36f80f532acf0bd7ddd",
+          "seconds": 0.385,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "0f7e95dd2d6950cbbaa0e12fa57e5f06cd5010d7b2e0f2cacc63c0601c2b1a70"
+        }
+      },
+      "proposals": {},
+      "reviews": [],
+      "triage": "eligible"
+    },
+    {
+      "case": "astanin-python-tabulate-315",
+      "url": "https://github.com/astanin/python-tabulate/issues/315",
+      "base": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "started": "2026-12-21T06:41:21+00:00",
+      "finished": "2026-12-21T06:41:22+00:00",
+      "status": "not_reproduced",
+      "inputs": {
+        "plan.json": "5aea5cb60ae7ec32df14050f21f6e94137e438f20f6d8fbe4ceeea71c1573d49",
+        "repro.py": "c7751a265fe0a7acfefa8d8f09a76792806393041d90991c5a910223d42c2548",
+        "requirements.txt": "7b2e92a830eb979f294dd01f7f0edabaf615f807dd4ff36dde489db7758feed3"
+      },
+      "trace_sha256": "b41710c694c6727456b2b55f2fa7b14a51bc2145b8e2a898159401e5e66ffb80",
+      "attempts": 0,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "16657b916c428ebea56697f63b68c63f4fef4762770c1dce0e1a2bd2bb112690",
+          "seconds": 0.077
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.075
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "29a1dfa217411e3ec75b187aece9d4cc189b944a7921cd7a13b3913aac894775",
+          "seconds": 0.384
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.011
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "68c1a58e53d3d9ccff18b3c938be1669f7b538182f8cbe1fa2cc885ec926af69",
+          "seconds": 0.021
+        },
+        "red-1": {
+          "returncode": 0,
+          "sha256": "672fbc55c9d3752f7d2fe6c2abc7097cd55cc64cea7f42df9c7dc72a94426478",
+          "seconds": 0.335,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "dfa8653ef037375441f298f95fe57f0c80eedd0cbd38d23202f445ee3f728c55"
+        }
+      },
+      "proposals": {},
+      "reviews": [],
+      "triage": "eligible"
+    },
+    {
+      "case": "astanin-python-tabulate-336",
+      "url": "https://github.com/astanin/python-tabulate/issues/336",
+      "base": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+      "started": "2026-12-21T06:41:22+00:00",
+      "finished": "2026-12-21T06:41:23+00:00",
+      "status": "not_reproduced",
+      "inputs": {
+        "plan.json": "ef04787e5d2b8fe3b666623775351a14d912df070a26b26a59943ae36dc20dc1",
+        "repro.py": "2d5d048ccaaa5082a390db2450c97ce57b5a855d0d2d4837a997c1dcf95b2f53",
+        "requirements.txt": "7b2e92a830eb979f294dd01f7f0edabaf615f807dd4ff36dde489db7758feed3"
+      },
+      "trace_sha256": "f8461bf533e9cce24b816ba48ac6dbb92cb33aede1f9253a64a18bebcd42546e",
+      "attempts": 0,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "16657b916c428ebea56697f63b68c63f4fef4762770c1dce0e1a2bd2bb112690",
+          "seconds": 0.04
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.021
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "daa77a096c0f1f751001b88840d451a05dc616bed2516b57502073b51634f292",
+          "seconds": 0.287
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.019
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "8e9c5b151ff7f69ba1d1edd3a86fe7c35018c8718438d9781b6906ee2f017b23",
+          "seconds": 0.019
+        },
+        "red-1": {
+          "returncode": 0,
+          "sha256": "5164f14a42658be5d1179800f2eebf1b30085d714e65b1bfd46a82e08db04b88",
+          "seconds": 0.443,
+          "tests": 4,
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "71f3de0db5ae56ecaf1414573650cee9799ea41c9281cf1c5ee4d84a6cfb8c7c"
+        }
+      },
+      "proposals": {},
+      "reviews": [],
+      "triage": "excluded"
+    },
+    {
+      "case": "modelcontextprotocol-python-sdk-3886",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3886",
+      "base": "159edd355ced5c9be0ae6f3b8a51981e71af9a8e",
+      "started": "2026-12-21T06:41:22+00:00",
+      "finished": "2026-12-21T06:41:44+00:00",
+      "status": "rejected",
+      "inputs": {
+        "plan.json": "eef8a749f645ea6087cba8ece44c27838ea2075bcb0c727803c1cbbd72ad3bde",
+        "repro.py": "a22389f283a5ae3bc2d94011815c130ea6ff818bb6456c2eec67b966d84e6f2c"
+      },
+      "trace_sha256": "72543cae4ae8c861c606dfd54b64071604c250fff88d768f2be57a9ff65392c5",
+      "attempts": 1,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "d5509146f0574ccd643ae8e2673bf95759f336b6a1b190bb24489c5d9c37529e",
+          "seconds": 0.392
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.02
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "f419e4be95447400f9dbebe2e389988f549d8c9ecae7682b861f109e457a7383",
+          "seconds": 5.72
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.011
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "5bb0be757be6e69f12245ec051a85c7ccba9ce515e63432f5d9b412a35ffdbfc",
+          "seconds": 0.021
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "a128da3e0467c16fc6b94cb5dcff1d6cfed772ad1657d4da9afcea238cd0185e",
+          "seconds": 4.47,
+          "tests": 3,
+          "passed": 0,
+          "failed": 3,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 3,
+          "junit_sha256": "e73a4db3008b5b0553b75fdce60c8581032054fe1cbd3834daf8521780ab0d0f"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "92a6cf8f36ee475edbe4dc5db571bd8de2af752618f49d8f5692af3fd26bb212",
+          "seconds": 2.336,
+          "tests": 3,
+          "passed": 0,
+          "failed": 3,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 3,
+          "junit_sha256": "5f5efab784a2fe4f6f8032793b3c4c67b368dc8a64381cf44f12e0b9c8a9900a"
+        },
+        "try-1-apply": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.022
+        },
+        "try-1-green": {
+          "returncode": 0,
+          "sha256": "ea9198bf7a121e826314a68b80190897a2d1cd2c5aa063d605b1f1117f8304c3",
+          "seconds": 2.251,
+          "tests": 3,
+          "passed": 3,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "6a26aba16c7efe5c9e913c5b20f52b955000e129ca77b179e7c81bbbfa53f43b"
+        },
+        "try-1-regression": {
+          "returncode": 0,
+          "sha256": "6411f827b9d03f09faf592ccc9f0304426287176b685ee3eea6e625ddb431bac",
+          "seconds": 3.206,
+          "tests": 151,
+          "passed": 151,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "e2cd02cc9f2664c6e415b3f627ad827299a965ef3020f5254eb27fd8ba853dbd"
+        },
+        "try-1-check-1": {
+          "returncode": 0,
+          "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+          "seconds": 0.391
+        },
+        "try-1-check-2": {
+          "returncode": 0,
+          "sha256": "a7bd73b89ae9cd1aeae903de9f9842772c6eb2c5bf37b373b2627eaf90aeeaa9",
+          "seconds": 0.072
+        },
+        "try-1-check-3": {
+          "returncode": 0,
+          "sha256": "5116779e8a28a054fb2c0cf1adde80f238bff7bbdae34b664b81c15f567dcaba",
+          "seconds": 1.293
+        }
+      },
+      "proposals": {
+        "1": "9fbf4c767489a13fa5d4e193ae93b185fc557b100336035e7e95c57ad8ef7763"
+      },
+      "reviews": [
+        {
+          "attempt": 1,
+          "score": 80,
+          "added": 19,
+          "removed": 3,
+          "files": [
+            "src/mcp/server/mcpserver/utilities/func_metadata.py"
+          ]
+        }
+      ],
+      "triage": "eligible"
+    },
+    {
+      "case": "modelcontextprotocol-python-sdk-4151",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4151",
+      "base": "159edd355ced5c9be0ae6f3b8a51981e71af9a8e",
+      "started": "2026-12-21T06:41:22+00:00",
+      "finished": "2026-12-21T06:41:43+00:00",
+      "status": "accepted",
+      "inputs": {
+        "plan.json": "f8aa244966a84429d9f25628a3d70cc66d4b184f11e026458e46eb6564778dd9",
+        "repro.py": "1f52e1d438fb4e822d4a3a72551c2a37312635be8b97d90e8d0eda731be60190"
+      },
+      "trace_sha256": "6394f633ccd7f80aa76ae7cc79bbc212da3aa3ec9719d6317c9d9cf065b2acd8",
+      "attempts": 1,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "d5509146f0574ccd643ae8e2673bf95759f336b6a1b190bb24489c5d9c37529e",
+          "seconds": 0.39
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.019
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "91441a40b4eaf66c419ca6a27342ee1b812e65d2c890741c856f0d5bff45b07e",
+          "seconds": 5.702
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.011
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "174063e12fe632f6f37d6fcc7347e5003bb4d46436760f1d4c51eb4f28697354",
+          "seconds": 0.02
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "ed7cd03d622f920b7f05efa9c1473a6b175433371c5e0550bfe566eff43cf3b5",
+          "seconds": 4.508,
+          "tests": 2,
+          "passed": 0,
+          "failed": 2,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "9883cb79024bb890fda569ff66558d7bbbf3ce5994c9976b34532d68ffa81a80"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "812f72d941600a883d7975e35de381dbb48eeb9d3e9d82de5ddebaab1d7ed07a",
+          "seconds": 2.522,
+          "tests": 2,
+          "passed": 0,
+          "failed": 2,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "a771318bcc0d0fc19b7620a5139aed0922cf3a4979357050dd2c7055e2318233"
+        },
+        "try-1-apply": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.021
+        },
+        "try-1-green": {
+          "returncode": 0,
+          "sha256": "ce30369fe625f94867db0260498760222d60cfc93dd9608309c48507ad92704e",
+          "seconds": 2.241,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "3bac35790519239e54768775952cafd589236c19a707af3140fc53ce035a2f93"
+        },
+        "try-1-regression": {
+          "returncode": 0,
+          "sha256": "79087a1900c0a9da05c3fcdb088814245588dc497eabab3417a42854592e4af0",
+          "seconds": 2.451,
+          "tests": 29,
+          "passed": 29,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "15c6bde936b6d7140f18a2747c2574cd75c757750250857878cb0391ffc18f2c"
+        },
+        "try-1-check-1": {
+          "returncode": 0,
+          "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+          "seconds": 0.445
+        },
+        "try-1-check-2": {
+          "returncode": 0,
+          "sha256": "a7bd73b89ae9cd1aeae903de9f9842772c6eb2c5bf37b373b2627eaf90aeeaa9",
+          "seconds": 0.072
+        },
+        "try-1-check-3": {
+          "returncode": 0,
+          "sha256": "17e25123180795d716eeecf0d25de62f043ca889a76cce9eda7f329c602ab8b1",
+          "seconds": 1.41
+        }
+      },
+      "proposals": {
+        "1": "628c58443830f20b54c9f94b173c11c3a2039312c685de801c5f7746e6fc765d"
+      },
+      "reviews": [
+        {
+          "attempt": 1,
+          "score": 100,
+          "added": 2,
+          "removed": 2,
+          "files": [
+            "src/mcp/server/mcpserver/prompts/base.py"
+          ]
+        }
+      ],
+      "patch_sha256": "3310783f9c1553be795e57e08f7b3733b5df01230e3e52012c41fb69c75f41ef",
+      "triage": "eligible"
+    },
+    {
+      "case": "pyexcel-pyexcel-258",
+      "url": "https://github.com/pyexcel/pyexcel/issues/258",
+      "base": "481c616e7e734e2731b0cd15c82de8f95d0e2cc4",
+      "started": "2026-12-21T06:41:23+00:00",
+      "finished": "2026-12-21T06:41:33+00:00",
+      "status": "accepted",
+      "inputs": {
+        "plan.json": "549bfba11c0bb260fef95fb93bf4b5647f1d9c6d3c8b4ba6bdd21fa962005bfe",
+        "repro.py": "9b7b66b63aeeb640611854e2b385622015222a01a3ce90e151d063990c6500a0",
+        "requirements.txt": "43c063633f383d99ceea11f3592b5e253551c155e94a650227fae44bfc09e8f0"
+      },
+      "trace_sha256": "ff6cc575099e46a63487d2bc4502c2e1e45aa2a8194a792ab7ed281bfe60b4f5",
+      "attempts": 1,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "74db17f1c265626f86425485744c0bd4a83cf3e306c0165a7a29f902b1d40285",
+          "seconds": 0.073
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.022
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "f0aca71b26f7ed7b1f88e27b306eecca6bd7fd6b297abcdd6472d87b8b412fd9",
+          "seconds": 0.645
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.019
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "6b4ddb7ee1cc70c31d550e2cdba8076d25574228a155cd264c0a35e6ee29da9f",
+          "seconds": 0.019
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "86adbfbc1db710b64b62a533459cd74e5cee832146395bf53ecfc041266fe3f9",
+          "seconds": 1.203,
+          "tests": 5,
+          "passed": 1,
+          "failed": 4,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "98b598afdabd3c650408e0e4b0fd704af5b051079e7c7bf9449b636733b729f0"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "128a064893b7357453730a5de7fa88ad41a8693b6e96f5e91a13bd00cabd8b55",
+          "seconds": 0.656,
+          "tests": 5,
+          "passed": 1,
+          "failed": 4,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "b4dca01e7a032ec75ed5c6e297bf3784ab6142dc421d85ef91a29c05d3f1c292"
+        },
+        "try-1-apply": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.021
+        },
+        "try-1-green": {
+          "returncode": 0,
+          "sha256": "b06acb3f9b38335db0209c5a6ed8e65ca702012d5080b4bebf4eced263667382",
+          "seconds": 1.025,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "9c688316af5136865f1191450249d70980968aa74d752bc4e726e4eae3865a48"
+        },
+        "try-1-regression": {
+          "returncode": 0,
+          "sha256": "34d4474ec54a00d8f57f583a2f272c18a4e9c059f792a43631cda14d98ffa70d",
+          "seconds": 1.393,
+          "tests": 167,
+          "passed": 167,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "b9252c3a7ceb5208d61b9cdca826703932ae3e090fb66a38b1d71f55e1fe112a"
+        },
+        "try-1-check-1": {
+          "returncode": 0,
+          "sha256": "b9cf511501d306d2bd8355ccb165c8ddc0a6fdd62d7c72c4a7b1795cf8934c8c",
+          "seconds": 1.606
+        },
+        "try-1-check-2": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 1.3
+        },
+        "try-1-check-3": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.714
+        }
+      },
+      "proposals": {
+        "1": "bcdda01293e9106fda98b1b76e9f82e98a70c8eeb5aa8345c13dd4b261d2e62e"
+      },
+      "reviews": [
+        {
+          "attempt": 1,
+          "score": 100,
+          "added": 19,
+          "removed": 3,
+          "files": [
+            "pyexcel/internal/sheets/matrix.py"
+          ]
+        }
+      ],
+      "patch_sha256": "17b30bbe04f52a08be1b76467a6a06b5df10dae0f143b9662edee7e0995ba1b7",
+      "triage": "excluded"
+    },
+    {
+      "case": "pyexcel-pyexcel-285",
+      "url": "https://github.com/pyexcel/pyexcel/issues/285",
+      "base": "481c616e7e734e2731b0cd15c82de8f95d0e2cc4",
+      "started": "2026-12-21T06:41:33+00:00",
+      "finished": "2026-12-21T06:41:34+00:00",
+      "status": "not_reproduced",
+      "inputs": {
+        "plan.json": "762b30a1b4bf3f67594fb8bb0433efaf82b939b71961453940b57247f540c4e5",
+        "repro.py": "200f171055a76a4ea67d0a5e0ecab8305ef5a8756876edef7a4665586f3ddac8",
+        "requirements.txt": "f587bbf80a3c2d8361ead3968410ede0b39e31f4a3c7217e763f56d49e660963"
+      },
+      "trace_sha256": "5236f9b6e282285c4b6323a92dcce214122fc0d20f8a4bbe415f6adaf6d018c1",
+      "attempts": 0,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "74db17f1c265626f86425485744c0bd4a83cf3e306c0165a7a29f902b1d40285",
+          "seconds": 0.075
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.021
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "79e6fb64b8d272d3a0b41dd40207011f65cf9ed112bc5a466d3be210013556cc",
+          "seconds": 0.334
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.011
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "b4ecd39f65c345066965edb2fc1e2a296b78659c17e8b0596e49fb921f64ee9e",
+          "seconds": 0.021
+        },
+        "red-1": {
+          "returncode": 0,
+          "sha256": "3605abb09038ce24e90d81df8f7c0d87bb6f647a5e016bf461d8a8fcb408f6e9",
+          "seconds": 0.393,
+          "tests": 1,
+          "passed": 1,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "e5fdec84413d3955dc61d3fd425fc2c78732b11f0ff62fb14251b4eaab8b2075"
+        }
+      },
+      "proposals": {},
+      "reviews": [],
+      "triage": "eligible"
+    },
+    {
+      "case": "scrapinghub-dateparser-1637",
+      "url": "https://github.com/scrapinghub/dateparser/issues/1637",
+      "base": "991a2b7e4e590918e9196518e85097f752fca7a9",
+      "started": "2026-12-21T06:41:35+00:00",
+      "finished": "2026-12-21T06:41:51+00:00",
+      "status": "rejected",
+      "inputs": {
+        "plan.json": "50b26b99c1221b1a4d54ad7f527cbd280f02b423da1e70deec4306d9750edfa3",
+        "repro.py": "8e49b7d9057937275777260165fce1a8960f0f3d8a05e1616ee884d9ee267b89",
+        "requirements.txt": "57e691f70b6c133e4e803a53cb1fa4039402a93257d3056060ce7c1e7a62de2c"
+      },
+      "trace_sha256": "b6106382e8b5879a3cb7f09b095369c3c964628cf879bc75a6c4a537de4d0c3a",
+      "attempts": 1,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "72a0afbe27d6a8086fdb718f0b6c9d09a2d9f47b7520177078f910fd35c03e89",
+          "seconds": 0.128
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.021
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "ba9e85b83d76e3c16439b20e931c259c0909ad796708ccfebac01f7d37445b5f",
+          "seconds": 1.227
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.011
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "45620fb0aeeef5e783b0e4497958133a60fa0b5b9ebaf32658ad29b1839c6f11",
+          "seconds": 0.021
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "f482753c68e4de2b8276fb215be0bc0a8196d2998376a3da24f0529c007e4a67",
+          "seconds": 0.8,
+          "tests": 2,
+          "passed": 1,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "21cf9a9753d9b066fa6614bd3ef30167aeac715c3ccf9037e02c705bba12e011"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "5204ec573fdd776d04cd2ee4443ccc3d1d2dd8948534f0c737d2e1d76e84fbe1",
+          "seconds": 0.717,
+          "tests": 2,
+          "passed": 1,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "a32c538c7b0c9ab65e72b8f7a410b74653ba1c72bc1f45e11c12b9520fe78123"
+        },
+        "try-1-apply": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.021
+        },
+        "try-1-green": {
+          "returncode": 0,
+          "sha256": "4de64934605dc63b561f8b2a59ff4a7fa10d1068e8dfcae0f632ddefa3a3b684",
+          "seconds": 0.71,
+          "tests": 2,
+          "passed": 2,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "0296850a6dc69689300dbe7a2f1e54046e9fdf8286ea06aff317f83953de5d73"
+        },
+        "try-1-regression": {
+          "returncode": 1,
+          "sha256": "654deddc083367b09da002ff95e94c8d763d514fa5ba2e40cff4b49aaea37c9e",
+          "seconds": 11.387,
+          "tests": 833,
+          "passed": 832,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "d38bc7674d0f4bb864cc681db99361eb8de67d46a0c6d0e90adb3138f7ade36f"
+        }
+      },
+      "proposals": {
+        "1": "a83bc71e01e5b9efc69970177d0d4ed0d8b93e2f7b61361e30695190ac4c2a5a"
+      },
+      "reviews": [],
+      "triage": "excluded"
+    },
+    {
+      "case": "scrapy-itemloaders-73",
+      "url": "https://github.com/scrapy/itemloaders/issues/73",
+      "base": "02e59bb384c2385bc3366db0d5e240fae5b0828b",
+      "started": "2026-12-21T06:41:43+00:00",
+      "finished": "2026-12-21T06:41:58+00:00",
+      "status": "rejected",
+      "inputs": {
+        "plan.json": "c4b11730dcd3f4c413a18a52d2b006c141a6037b770eedb04706b88d5b6daf1e",
+        "repro.py": "032b85aa02205606469b629f8e664a4098ea284ec78108b5bcb8f263eac668e2",
+        "requirements.txt": "5367503b8cc8438a7e9249c132eadf1f4d960e06772f0885cefdb750718cedd7"
+      },
+      "trace_sha256": "cd428a8bf7904719cb9d598a3765381b9a6d0ab1cc3f7149c3ed4ceed665f751",
+      "attempts": 1,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "14c4930258fc685013a096a2a6d147bbfab2ed6ade5a4550a76e2f842e49d25a",
+          "seconds": 0.041
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.021
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "114e8b6b90ed0c5b5bbce5c5c87ad794e3a12278a5923d0e59d8ab34311a2a26",
+          "seconds": 1.594
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.022
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "5694c57cb71eedcf73fbdb20e2cdb8d10aefe2ae7db3eb56d2ec57a40b145e78",
+          "seconds": 0.022
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "d0bcfb8d234295b6aff392312cf811270249eb607216df39c50e00802dfc2325",
+          "seconds": 1.599,
+          "tests": 4,
+          "passed": 1,
+          "failed": 3,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 2,
+          "junit_sha256": "7293614ffbf6da060782a25bf44fa040d2ee6fa1c0b6b4242b9a1cf7ad41131e"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "8883bfd73951249e5bffe511de58ce2b92e7f0702813c16b01a365ccd0b6738f",
+          "seconds": 1.025,
+          "tests": 4,
+          "passed": 1,
+          "failed": 3,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 2,
+          "junit_sha256": "0a4db79007bd010d89aec3eac2ad6f36c74d2b8395dbc70d6a9e50cf6dd90d69"
+        },
+        "try-1-apply": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.02
+        },
+        "try-1-green": {
+          "returncode": 0,
+          "sha256": "af0016b6a7804ed794847e0b6ff79861c3d4b7aadb21b46c39218574de15bb84",
+          "seconds": 0.874,
+          "tests": 4,
+          "passed": 4,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "3163a004c0b087732fa456692ad78cd2a3a8f77a4fe7b10729cd1ee9495e75c1"
+        },
+        "try-1-regression": {
+          "returncode": 0,
+          "sha256": "98593ff2195e534920cb6df36b11f36f4c16170d712d7e542dd955f14620e894",
+          "seconds": 1.304,
+          "tests": 67,
+          "passed": 67,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "a6668e68cd5d1c05ff7ff313f0794e2461e31e1699a31c01126a2eacc01eced3"
+        },
+        "try-1-check-1": {
+          "returncode": 0,
+          "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+          "seconds": 0.291
+        },
+        "try-1-check-2": {
+          "returncode": 0,
+          "sha256": "3bc53bf3e981a98a34a852e175bf9b77af841edea74fca595d9aedcbaf9a4938",
+          "seconds": 0.023
+        },
+        "try-1-check-3": {
+          "returncode": 0,
+          "sha256": "5ca59a2361304496c36048048a43aa6f41eb23e74111d16719b962637888fc08",
+          "seconds": 3.117
+        },
+        "try-1-check-4": {
+          "returncode": 0,
+          "sha256": "bbb6ffa7d7107b760478161908c009d3b85b078b80d54e3ad8dcd57bfe91a142",
+          "seconds": 3.439
+        }
+      },
+      "proposals": {
+        "1": "06cea16fba5cda71002964398b406edd43c0ef8ba019b75fb8be3d32466e8a9b"
+      },
+      "reviews": [
+        {
+          "attempt": 1,
+          "score": 80,
+          "added": 3,
+          "removed": 3,
+          "files": [
+            "itemloaders/__init__.py"
+          ]
+        }
+      ],
+      "triage": "excluded"
+    },
+    {
+      "case": "textualize-rich-4247",
+      "url": "https://github.com/Textualize/rich/issues/4247",
+      "base": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+      "started": "2026-12-21T06:41:44+00:00",
+      "finished": "2026-12-21T06:41:47+00:00",
+      "status": "reproduced",
+      "inputs": {
+        "plan.json": "312f2c0aa55e660d25b7f14665328889f89c39ce619ade32abb1e8fc1b2b83fc",
+        "repro.py": "800abe22d8b26b4ee5be9d2720023ecf58964e05dbdb07197c3b6f9fc363f2a2",
+        "requirements.txt": "72bc79deb150a8183cb102c506a971bc95b308a61d646aa15af801d4dadd4825"
+      },
+      "trace_sha256": "7372e8ec511efa6ede7b9145bb686bd7f0dfb20a1b3f8a11359b4771cb601cca",
+      "attempts": 0,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "4255d849b238f88d28bf1eeda2f799c55702ef14116bb23c0b5a135e6dea047e",
+          "seconds": 0.338
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.019
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "1cf8440a0d72111e70b16c79251bdb0a95b0a5c88fd4c76c86cd5f37cd48d9df",
+          "seconds": 1.193
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.023
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "257e9ac3efa2c646a449e62f6fc343f263c16a38a6feb66e93b5b2b3cb7d05cb",
+          "seconds": 0.021
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "4e8032051fef0ecaa5a1420368e61f0cc21bd25e964da76c376255eb076781c8",
+          "seconds": 0.433,
+          "tests": 3,
+          "passed": 0,
+          "failed": 3,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 3,
+          "junit_sha256": "46a1dc1750b5c3c5c894b203334366ae209d63dd8889338adaf5d74bdbe51860"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "4e8032051fef0ecaa5a1420368e61f0cc21bd25e964da76c376255eb076781c8",
+          "seconds": 0.436,
+          "tests": 3,
+          "passed": 0,
+          "failed": 3,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 3,
+          "junit_sha256": "6e256d2fddb74dc160458d628072b8e0cd5762b35f75b29b936d0bc888b393b0"
+        }
+      },
+      "proposals": {},
+      "reviews": [],
+      "triage": "eligible"
+    },
+    {
+      "case": "textualize-rich-4250",
+      "url": "https://github.com/Textualize/rich/issues/4250",
+      "base": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+      "started": "2026-12-21T06:41:47+00:00",
+      "finished": "2026-12-21T06:41:59+00:00",
+      "status": "accepted",
+      "inputs": {
+        "plan.json": "5e3b79998715425634a227c878318d81fbb92332f3405c3d76c571b6b614d203",
+        "repro.py": "bdbf23435c6c854ec9d52dbfad0669ec23e324602f4abaa437ecbe1b7f9dc186",
+        "requirements.txt": "72bc79deb150a8183cb102c506a971bc95b308a61d646aa15af801d4dadd4825"
+      },
+      "trace_sha256": "20cfd2ee4672881c059516043a10392d17b4ef83a5359f4084590e6e159c3844",
+      "attempts": 1,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "4255d849b238f88d28bf1eeda2f799c55702ef14116bb23c0b5a135e6dea047e",
+          "seconds": 0.172
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.02
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "802c2d5fa5fa421f3e32175c8ec973344ef158e535fb292e01cb50fa74d6afa2",
+          "seconds": 0.964
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.011
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "4b895b94a0abe18aa48b661b73ec50a6c69b81660fd6a825dbfc6aa01d141025",
+          "seconds": 0.021
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "dfe97ed68839ae138d2c37a4dfad270215da6d16f0556f296fd4a580ef660d8a",
+          "seconds": 0.398,
+          "tests": 6,
+          "passed": 1,
+          "failed": 5,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 2,
+          "junit_sha256": "d8bd90422ff02eddd4909095c492e18eb885186647da8dd8702d1e6640785553"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "45476d60847a2ddcd262b62f2f51e8d13cebc0372f6045a50c87dda1c11badf7",
+          "seconds": 0.394,
+          "tests": 6,
+          "passed": 1,
+          "failed": 5,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 2,
+          "junit_sha256": "b7ff3cd5a3b9a1573e45ceea7773fe8a28c9034530e97fda8acf3eb8243093e6"
+        },
+        "try-1-apply": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.02
+        },
+        "try-1-green": {
+          "returncode": 0,
+          "sha256": "c2c6b596f6326dec34c3110029f10ae752a6b80ef7dd9f3d368c2793a9363a31",
+          "seconds": 0.397,
+          "tests": 6,
+          "passed": 6,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "21ebb7e7799167f2cfc91f5aa0d342d6f819ce39255bc7191e6d06a75ee22009"
+        },
+        "try-1-regression": {
+          "returncode": 0,
+          "sha256": "b8ae629513d6cf9e66641e843871f76428e3cd5eaea7b801a7bf59e60af0de17",
+          "seconds": 2.854,
+          "tests": 54,
+          "passed": 54,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "dd33de7de90828bb197d476d5a7a7210731f3387cb99bd572e5dadebc8790b18"
+        },
+        "try-1-check-1": {
+          "returncode": 0,
+          "sha256": "209305ba0e85531381f2195225d3bb77d9fa3634d145aea6c632c8ba2e3410b7",
+          "seconds": 1.631
+        },
+        "try-1-check-2": {
+          "returncode": 0,
+          "sha256": "491f2304d8f2c8f1671935be0737116adcdf690bd43abfa3132286dc3985dacc",
+          "seconds": 1.841
+        },
+        "try-1-check-3": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.445
+        }
+      },
+      "proposals": {
+        "1": "283d1a9b4a1151c1590bf1a114e1763436e3d0ae61b394f92613d1e2d19eb582"
+      },
+      "reviews": [
+        {
+          "attempt": 1,
+          "score": 100,
+          "added": 2,
+          "removed": 1,
+          "files": [
+            "rich/file_proxy.py"
+          ]
+        }
+      ],
+      "patch_sha256": "c1b48e142fb9c2436809e37187e66b4b9a983cf7abee5e76f23633465ffcdf2c",
+      "triage": "eligible"
+    },
+    {
+      "case": "textualize-rich-4254",
+      "url": "https://github.com/Textualize/rich/issues/4254",
+      "base": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+      "started": "2026-12-21T06:41:51+00:00",
+      "finished": "2026-12-21T06:41:53+00:00",
+      "status": "reproduced",
+      "inputs": {
+        "plan.json": "fe77a04b003d0784bb0caffc3f18ef9c109727f35c3eb076f2899de5568876f0",
+        "repro.py": "9bf2ed81f5403e82d0c9aa34a0ba6193ede0965fa41c2932296da3e81c3b8141",
+        "requirements.txt": "72bc79deb150a8183cb102c506a971bc95b308a61d646aa15af801d4dadd4825"
+      },
+      "trace_sha256": "dc85c6d8b432f707e6d0c861b72bf1475664aa7b8c0b46fbcb31c0885402d820",
+      "attempts": 0,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "4255d849b238f88d28bf1eeda2f799c55702ef14116bb23c0b5a135e6dea047e",
+          "seconds": 0.13
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.021
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "bf9ecb89fcd308cb652e5b96855727e2c84d036a376945ac7d63d9b8ba48624b",
+          "seconds": 0.715
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.01
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "0f6e834e77463fac8b23bd24605f1359c173344e889114cd9f266f448518155a",
+          "seconds": 0.021
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "a82e93cfc80eabc834cf35cd40df4b874f9673c673903cac61a96d3fb3e12bfd",
+          "seconds": 0.35,
+          "tests": 1,
+          "passed": 0,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "6bd6df7a290e93d577177d763f85c7af4cc77a65a1aadbd58e6d55770f53b281"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "a82e93cfc80eabc834cf35cd40df4b874f9673c673903cac61a96d3fb3e12bfd",
+          "seconds": 0.403,
+          "tests": 1,
+          "passed": 0,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "bdb5c5ce1dcc8e035a77d93f216efc3a6b913596e79c98f8f78bae48ee2bf8ba"
+        }
+      },
+      "proposals": {},
+      "reviews": [],
+      "triage": "eligible"
+    },
+    {
+      "case": "textualize-rich-4267",
+      "url": "https://github.com/Textualize/rich/issues/4267",
+      "base": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+      "started": "2026-12-21T06:41:53+00:00",
+      "finished": "2026-12-21T06:42:03+00:00",
+      "status": "accepted",
+      "inputs": {
+        "plan.json": "5fef09b963a0fa493ab483b0fdf57ab8d1acc6b8b544955118bb89db3173f13a",
+        "repro.py": "c993a9287ab96214cd238b917cad3f03f3622b88d7fba4e831a629510bc91b29",
+        "requirements.txt": "72bc79deb150a8183cb102c506a971bc95b308a61d646aa15af801d4dadd4825"
+      },
+      "trace_sha256": "1a6373ef0de6dba61d85573bca72dd432eddfd1d8c123fff03d574edc9f20a34",
+      "attempts": 2,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "4255d849b238f88d28bf1eeda2f799c55702ef14116bb23c0b5a135e6dea047e",
+          "seconds": 0.132
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.021
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "5bed2f9deb504322823ba8d1cffdbcb25cc537ac22e3c97bdd216692facd21d1",
+          "seconds": 0.648
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.011
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "c601aa3b00f829e7db46f73621b462d48026a5fe9d96505c64b99d6ca675e05f",
+          "seconds": 0.02
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "4ae3804529a7b344a064a544f0a63387196011175cc359fbed56d9d9a5e3d18b",
+          "seconds": 0.349,
+          "tests": 10,
+          "passed": 4,
+          "failed": 6,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "5b665e6d740656c232c48e85527320feb200bf65a609d34acc3f6dbc251fda78"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "8c5a477c4292672b68dc7e99c494e8e58ebf204351ade3a2cf1e1ec3c3b40976",
+          "seconds": 0.502,
+          "tests": 10,
+          "passed": 4,
+          "failed": 6,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 1,
+          "junit_sha256": "4751fa9bb226bef480aa08d07828c7e85a0dc913616683f855c4b9e766a5b288"
+        },
+        "try-1-apply": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.021
+        },
+        "try-1-green": {
+          "returncode": 1,
+          "sha256": "71b2861a5abe9ddfd123d5269a929a169c3efab56b5d7fdfd86888f23719bb7b",
+          "seconds": 0.347,
+          "tests": 10,
+          "passed": 7,
+          "failed": 3,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "24ea3dd1115513d8af98a4df2af44ed4be21f63dc15b9dfee86c048c993823c1"
+        },
+        "try-2-apply": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.02
+        },
+        "try-2-green": {
+          "returncode": 0,
+          "sha256": "e8b981c8b9010bb633ad4e4d591190d80aad92cbe20d00915232255ce3e7fd94",
+          "seconds": 0.347,
+          "tests": 10,
+          "passed": 10,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "989a8652dfa0a49eef0f7f12a694e6c480894fd59f41155a0b7e68038a3b0d6f"
+        },
+        "try-2-regression": {
+          "returncode": 0,
+          "sha256": "12f32c9def30b2f27c9a9f4956bddb9897d1c84a2270d73bb6f95ffbc94c892a",
+          "seconds": 1.035,
+          "tests": 240,
+          "passed": 240,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "ca15ebf3b41aac38960beda6fc322cf3d652a630c57ffd9b52b594594823e96c"
+        },
+        "try-2-check-1": {
+          "returncode": 0,
+          "sha256": "209305ba0e85531381f2195225d3bb77d9fa3634d145aea6c632c8ba2e3410b7",
+          "seconds": 1.569
+        },
+        "try-2-check-2": {
+          "returncode": 0,
+          "sha256": "491f2304d8f2c8f1671935be0737116adcdf690bd43abfa3132286dc3985dacc",
+          "seconds": 1.999
+        },
+        "try-2-check-3": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.349
+        }
+      },
+      "proposals": {
+        "1": "5bed02aa6a29b5383ea91e637c3bf5000429a643b781e4c1276b1a08bd6f9923",
+        "2": "f2f30f8a57d50b54400ba13287c1d2e578ecf1a11bd90dcfbd5d484512ee82ca"
+      },
+      "reviews": [
+        {
+          "attempt": 2,
+          "score": 100,
+          "added": 10,
+          "removed": 4,
+          "files": [
+            "rich/_emoji_replace.py",
+            "rich/markup.py"
+          ]
+        }
+      ],
+      "patch_sha256": "d4969c1f2219f4206f695ad681543349241455c142f3a044a79b8f1d5d71cd98",
+      "triage": "eligible"
+    },
+    {
+      "case": "tqdm-tqdm-1575",
+      "url": "https://github.com/tqdm/tqdm/issues/1575",
+      "base": "58cfdc637a73d96aa9b0869438727e6eb1e47585",
+      "started": "2026-12-21T06:41:58+00:00",
+      "finished": "2026-12-21T06:42:03+00:00",
+      "status": "rejected",
+      "inputs": {
+        "plan.json": "4cc8ca930a8d67d5d3544f6b9b8450deae9d74d0cd3bfaa7d319a4dbfacaf89d",
+        "repro.py": "fc3ebd2c96292b30fca6fe79495ff9fe8b2d0ae3095ccce9d61e497b1f9441f8",
+        "requirements.txt": "50ecf4fbd635bbefe95e5dbbe703752f5917917b6220731cb2ebe8112fb50714"
+      },
+      "trace_sha256": "e7be450504a0e56cf94a7b665d2965573d765186d747ded32ebcbfae27660600",
+      "attempts": 1,
+      "steps": {
+        "worktree": {
+          "returncode": 0,
+          "sha256": "82a70b6ff5fc7f7217caeb6afb054c9b0ddeae21133aa5bb110472f528b9998f",
+          "seconds": 0.04
+        },
+        "venv": {
+          "returncode": 0,
+          "sha256": "fdaea3ca72a9f48cf16e8d342274be8310a15d15bd6235955010add511c84583",
+          "seconds": 0.02
+        },
+        "install-1": {
+          "returncode": 0,
+          "sha256": "53a9675ea2aea27d7078400acdcf15be0b8acd81152245c6b282bc5060a28311",
+          "seconds": 0.601
+        },
+        "python": {
+          "returncode": 0,
+          "sha256": "9d0ae83e540febd225949f3df4aba97c7a9f79fcf745d6c835780f52a57b50cf",
+          "seconds": 0.01
+        },
+        "packages": {
+          "returncode": 0,
+          "sha256": "20abad090dd8b073841f5d0e7679eb3b70a9a992cbad379afd617e15b5ceae55",
+          "seconds": 0.011
+        },
+        "red-1": {
+          "returncode": 1,
+          "sha256": "418a3940f5957c740bc599db8c1abb0eed3d72d6c81acb25c0987c91abd8b91e",
+          "seconds": 0.294,
+          "tests": 5,
+          "passed": 1,
+          "failed": 4,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 3,
+          "junit_sha256": "98e20c35cccb5b0561d30ed8b15e3f187848ed17a6975558b8b9a4beb4c3b47d"
+        },
+        "red-2": {
+          "returncode": 1,
+          "sha256": "86b94a4b7fcca71bf7625c2bb157339eb27123fa12e6e3aaa14f7e47106741e5",
+          "seconds": 0.343,
+          "tests": 5,
+          "passed": 1,
+          "failed": 4,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 3,
+          "junit_sha256": "724274447da5f6135e52707d660bc11ec774499f063930d4b915a51abde47831"
+        },
+        "try-1-apply": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.023
+        },
+        "try-1-green": {
+          "returncode": 0,
+          "sha256": "f19fbe524c387da1810b74dfe21f9a412c4f9d77719215d1e9575006e0c30cc0",
+          "seconds": 0.347,
+          "tests": 5,
+          "passed": 5,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "d55529230e314a873487e5c4bf3e4af15557514bf8a1de90bebea173b9394cd8"
+        },
+        "try-1-regression": {
+          "returncode": 0,
+          "sha256": "97adeaf3f1e6588b584231ebb14d24a88c5d2b1ea740bbc0500652967c211d4c",
+          "seconds": 0.764,
+          "tests": 96,
+          "passed": 96,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "matched": 0,
+          "junit_sha256": "cddb42ae4b4fcace48d6ec630088590ae89a595caa7b360e65347acf761e24c4"
+        },
+        "try-1-check-1": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.98
+        },
+        "try-1-check-2": {
+          "returncode": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "seconds": 0.616
+        }
+      },
+      "proposals": {
+        "1": "8262ea44334572bdd50b711c1f7b59b6169a0636cec56cd53bf348d70e973420"
+      },
+      "reviews": [
+        {
+          "attempt": 1,
+          "score": 80,
+          "added": 14,
+          "removed": 2,
+          "files": [
+            "tqdm/std.py"
+          ]
+        }
+      ],
+      "triage": "excluded"
+    }
+  ]
+}

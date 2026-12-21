@@ -1,0 +1,41 @@
+{
+  "repo": "astanin/python-tabulate",
+  "number": 315,
+  "base": "268615a5c27dc40e5c22454c07b44d5c50410da0",
+  "python": "3.12",
+  "test_path": "test/test_issue_315.py",
+  "failure": "IndexError: list index out of range",
+  "regression": [
+    "test/test_input.py",
+    "test/test_output.py"
+  ],
+  "checks": [
+    [
+      "ruff",
+      "check",
+      "tabulate/__init__.py",
+      "test/test_issue_315.py"
+    ],
+    [
+      "ruff",
+      "format",
+      "--check",
+      "tabulate/__init__.py",
+      "test/test_issue_315.py"
+    ]
+  ],
+  "source_files": [
+    "tabulate/__init__.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "{python}",
+      "-r",
+      "{case}/requirements.txt"
+    ]
+  ]
+}

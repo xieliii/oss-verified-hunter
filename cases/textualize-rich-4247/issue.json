@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/Textualize/rich/issues/4247",
+  "number": 4247,
+  "title": "[BUG] Text.align exceeds requested width with a wide padding character",
+  "state": "OPEN",
+  "observed_at": "2026-11-30T16:37:00.917670+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "LabeledEvent",
+      "url": null
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/Textualize/rich/issues/4247#issuecomment-6592250342"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/Textualize/rich/issues/4247#issuecomment-6708273523"
+    }
+  ],
+  "snapshot_sha256": "aa2950c2d286e96746949e47d481149933fb8794e5099cac05e6088363e481f7"
+}

@@ -1,0 +1,44 @@
+{
+  "repo": "modelcontextprotocol/python-sdk",
+  "number": 4151,
+  "base": "159edd355ced5c9be0ae6f3b8a51981e71af9a8e",
+  "python": "3.12",
+  "test_path": "tests/server/mcpserver/prompts/test_issue_4151.py",
+  "failure": "assert 1 == 2",
+  "regression": [
+    "tests/server/mcpserver/prompts/test_base.py",
+    "tests/server/mcpserver/prompts/test_manager.py"
+  ],
+  "checks": [
+    [
+      "ruff",
+      "check",
+      "."
+    ],
+    [
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    [
+      "pyright",
+      "--outputjson",
+      "src/mcp/server/mcpserver/prompts/base.py",
+      "tests/server/mcpserver/prompts/test_issue_4151.py"
+    ]
+  ],
+  "source_files": [
+    "src/mcp/server/mcpserver/prompts/base.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "sync",
+      "--frozen",
+      "--no-default-groups",
+      "--group",
+      "dev"
+    ]
+  ]
+}

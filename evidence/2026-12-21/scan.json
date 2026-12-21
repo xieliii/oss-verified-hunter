@@ -1,0 +1,2795 @@
+{
+  "schema_version": 1,
+  "run": "20261221T033335Z-4785c0b3",
+  "finished_at": "2026-12-21T03:36:04+00:00",
+  "searches": {
+    "modelcontextprotocol/python-sdk": "https://api.github.com/search/issues?q=repo%3Amodelcontextprotocol%2Fpython-sdk+is%3Aissue+is%3Aopen&sort=created&order=desc&per_page=45",
+    "Textualize/rich": "https://api.github.com/search/issues?q=repo%3ATextualize%2Frich+is%3Aissue+is%3Aopen&sort=created&order=desc&per_page=45",
+    "astanin/python-tabulate": "https://api.github.com/search/issues?q=repo%3Aastanin%2Fpython-tabulate+is%3Aissue+is%3Aopen&sort=created&order=desc&per_page=45",
+    "scrapinghub/dateparser": "https://api.github.com/search/issues?q=repo%3Ascrapinghub%2Fdateparser+is%3Aissue+is%3Aopen&sort=created&order=desc&per_page=45",
+    "scrapy/itemloaders": "https://api.github.com/search/issues?q=repo%3Ascrapy%2Fitemloaders+is%3Aissue+is%3Aopen&sort=created&order=desc&per_page=45",
+    "pyexcel/pyexcel": "https://api.github.com/search/issues?q=repo%3Apyexcel%2Fpyexcel+is%3Aissue+is%3Aopen&sort=created&order=desc&per_page=45",
+    "tqdm/tqdm": "https://api.github.com/search/issues?q=repo%3Atqdm%2Ftqdm+is%3Aissue+is%3Aopen&sort=created&order=desc&per_page=45"
+  },
+  "issues": [
+    {
+      "url": "https://github.com/Textualize/rich/issues/4249",
+      "state": "open",
+      "updated_at": "2026-11-06T15:37:15Z",
+      "checked_at": "2026-12-21T03:34:29+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 90,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3897",
+      "state": "open",
+      "updated_at": "2026-12-11T10:50:46Z",
+      "checked_at": "2026-12-21T03:33:45+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 90,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3891",
+      "state": "open",
+      "updated_at": "2026-11-28T04:45:12Z",
+      "checked_at": "2026-12-21T03:33:45+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 90,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3821",
+      "state": "open",
+      "updated_at": "2026-11-15T19:23:25Z",
+      "checked_at": "2026-12-21T03:33:51+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 90,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4281",
+      "state": "open",
+      "updated_at": "2026-12-09T09:46:21Z",
+      "checked_at": "2026-12-21T03:34:07+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 85,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4269",
+      "state": "open",
+      "updated_at": "2026-12-04T13:25:46Z",
+      "checked_at": "2026-12-21T03:34:14+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 85,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4265",
+      "state": "open",
+      "updated_at": "2026-11-24T12:20:01Z",
+      "checked_at": "2026-12-21T03:34:16+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 85,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4175",
+      "state": "open",
+      "updated_at": "2026-12-20T14:09:25Z",
+      "checked_at": "2026-12-21T03:33:38+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 85,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4149",
+      "state": "open",
+      "updated_at": "2026-12-20T07:15:02Z",
+      "checked_at": "2026-12-21T03:33:38+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 85,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4292",
+      "state": "open",
+      "updated_at": "2026-12-20T15:06:50Z",
+      "checked_at": "2026-12-21T03:34:03+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4288",
+      "state": "open",
+      "updated_at": "2026-12-14T17:36:01Z",
+      "checked_at": "2026-12-21T03:34:03+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4267",
+      "state": "open",
+      "updated_at": "2026-12-18T00:35:16Z",
+      "checked_at": "2026-12-21T03:34:16+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4264",
+      "state": "open",
+      "updated_at": "2026-11-24T12:20:00Z",
+      "checked_at": "2026-12-21T03:34:18+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4247",
+      "state": "open",
+      "updated_at": "2026-11-07T14:35:51Z",
+      "checked_at": "2026-12-21T03:34:32+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3886",
+      "state": "open",
+      "updated_at": "2026-12-19T22:18:10Z",
+      "checked_at": "2026-12-21T03:33:46+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3862",
+      "state": "open",
+      "updated_at": "2026-11-29T04:51:42Z",
+      "checked_at": "2026-12-21T03:33:48+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3851",
+      "state": "open",
+      "updated_at": "2026-11-17T06:18:49Z",
+      "checked_at": "2026-12-21T03:33:49+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3837",
+      "state": "open",
+      "updated_at": "2026-12-20T14:36:28Z",
+      "checked_at": "2026-12-21T03:33:50+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4284",
+      "state": "open",
+      "updated_at": "2026-12-11T21:34:15Z",
+      "checked_at": "2026-12-21T03:34:03+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4278",
+      "state": "open",
+      "updated_at": "2026-11-30T14:30:48Z",
+      "checked_at": "2026-12-21T03:34:10+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4276",
+      "state": "open",
+      "updated_at": "2026-11-30T03:45:37Z",
+      "checked_at": "2026-12-21T03:34:11+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4262",
+      "state": "open",
+      "updated_at": "2026-11-26T18:04:11Z",
+      "checked_at": "2026-12-21T03:34:19+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4261",
+      "state": "open",
+      "updated_at": "2026-11-26T18:03:49Z",
+      "checked_at": "2026-12-21T03:34:21+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4259",
+      "state": "open",
+      "updated_at": "2026-11-29T15:19:58Z",
+      "checked_at": "2026-12-21T03:34:22+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4257",
+      "state": "open",
+      "updated_at": "2026-11-11T10:05:56Z",
+      "checked_at": "2026-12-21T03:34:24+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4256",
+      "state": "open",
+      "updated_at": "2026-11-10T11:06:22Z",
+      "checked_at": "2026-12-21T03:34:25+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4254",
+      "state": "open",
+      "updated_at": "2026-11-08T10:04:12Z",
+      "checked_at": "2026-12-21T03:34:28+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4250",
+      "state": "open",
+      "updated_at": "2026-11-08T18:46:31Z",
+      "checked_at": "2026-12-21T03:34:29+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4244",
+      "state": "open",
+      "updated_at": "2026-10-28T10:11:22Z",
+      "checked_at": "2026-12-21T03:34:35+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4237",
+      "state": "open",
+      "updated_at": "2026-10-17T02:44:47Z",
+      "checked_at": "2026-12-21T03:34:38+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/315",
+      "state": "open",
+      "updated_at": "2026-09-04T19:33:59Z",
+      "checked_at": "2026-12-21T03:34:52+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/231",
+      "state": "open",
+      "updated_at": "2022-12-27T15:00:32Z",
+      "checked_at": "2026-12-21T03:36:01+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/230",
+      "state": "open",
+      "updated_at": "2024-12-03T23:08:49Z",
+      "checked_at": "2026-12-21T03:35:59+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4151",
+      "state": "open",
+      "updated_at": "2026-12-18T10:08:18Z",
+      "checked_at": "2026-12-21T03:33:38+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4134",
+      "state": "open",
+      "updated_at": "2026-12-17T17:37:16Z",
+      "checked_at": "2026-12-21T03:33:40+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4132",
+      "state": "open",
+      "updated_at": "2026-12-19T07:23:21Z",
+      "checked_at": "2026-12-21T03:33:41+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4116",
+      "state": "open",
+      "updated_at": "2026-12-16T03:56:35Z",
+      "checked_at": "2026-12-21T03:33:42+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4115",
+      "state": "open",
+      "updated_at": "2026-12-15T20:52:26Z",
+      "checked_at": "2026-12-21T03:33:42+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4073",
+      "state": "open",
+      "updated_at": "2026-12-15T05:37:31Z",
+      "checked_at": "2026-12-21T03:33:43+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3974",
+      "state": "open",
+      "updated_at": "2026-12-16T18:25:59Z",
+      "checked_at": "2026-12-21T03:33:44+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3947",
+      "state": "open",
+      "updated_at": "2026-12-17T20:19:30Z",
+      "checked_at": "2026-12-21T03:33:44+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1748",
+      "state": "open",
+      "updated_at": "2026-05-29T06:15:53Z",
+      "checked_at": "2026-12-21T03:35:33+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4260",
+      "state": "open",
+      "updated_at": "2026-11-14T15:10:05Z",
+      "checked_at": "2026-12-21T03:34:21+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4239",
+      "state": "open",
+      "updated_at": "2026-10-21T10:39:41Z",
+      "checked_at": "2026-12-21T03:34:36+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4234",
+      "state": "open",
+      "updated_at": "2026-10-08T10:12:14Z",
+      "checked_at": "2026-12-21T03:34:40+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/pyexcel/pyexcel/issues/285",
+      "state": "open",
+      "updated_at": "2026-08-04T08:41:27Z",
+      "checked_at": "2026-12-21T03:35:16+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1591",
+      "state": "open",
+      "updated_at": "2026-11-24T06:52:51Z",
+      "checked_at": "2026-12-21T03:34:59+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4274",
+      "state": "open",
+      "updated_at": "2026-11-29T08:32:12Z",
+      "checked_at": "2026-12-21T03:34:13+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 65,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4270",
+      "state": "open",
+      "updated_at": "2026-12-19T01:00:16Z",
+      "checked_at": "2026-12-21T03:34:14+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4263",
+      "state": "open",
+      "updated_at": "2026-11-27T22:16:09Z",
+      "checked_at": "2026-12-21T03:34:19+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4255",
+      "state": "open",
+      "updated_at": "2026-12-01T07:58:19Z",
+      "checked_at": "2026-12-21T03:34:26+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4242",
+      "state": "open",
+      "updated_at": "2026-10-25T20:07:12Z",
+      "checked_at": "2026-12-21T03:34:35+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/299",
+      "state": "open",
+      "updated_at": "2023-11-24T17:55:49Z",
+      "checked_at": "2026-12-21T03:34:53+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/pyexcel/pyexcel/issues/282",
+      "state": "open",
+      "updated_at": "2026-08-04T08:42:22Z",
+      "checked_at": "2026-12-21T03:35:16+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1065",
+      "state": "open",
+      "updated_at": "2022-07-14T19:29:49Z",
+      "checked_at": "2026-12-21T03:35:04+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1728",
+      "state": "open",
+      "updated_at": "2026-03-25T14:36:31Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/pyexcel/pyexcel/issues/283",
+      "state": "open",
+      "updated_at": "2026-08-04T08:41:56Z",
+      "checked_at": "2026-12-21T03:35:16+00:00",
+      "status": "eligible",
+      "reason": "local_example",
+      "score": 55,
+      "pr_check": "verified",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3874",
+      "state": "open",
+      "updated_at": "2026-12-15T19:44:33Z",
+      "checked_at": "2026-12-21T03:33:47+00:00",
+      "status": "deferred",
+      "reason": "unverified_issue_or_links",
+      "score": 90,
+      "pr_check": "unknown",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4238",
+      "state": "open",
+      "updated_at": "2026-12-13T10:48:27Z",
+      "checked_at": "2026-12-21T03:34:37+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 85,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/Textualize/rich/pull/4286"
+      ]
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4141",
+      "state": "open",
+      "updated_at": "2026-12-18T15:54:23Z",
+      "checked_at": "2026-12-21T03:33:39+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 85,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/clebidk/python-sdk/pull/1"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1928",
+      "state": "open",
+      "updated_at": "2026-11-19T14:19:56Z",
+      "checked_at": "2026-12-21T03:35:22+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 85,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1929",
+        "https://github.com/tqdm/tqdm/pull/1938",
+        "https://github.com/tqdm/tqdm/pull/1968",
+        "https://github.com/tqdm/tqdm/pull/1998"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1810",
+      "state": "open",
+      "updated_at": "2026-09-03T09:40:36Z",
+      "checked_at": "2026-12-21T03:35:27+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 85,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1870"
+      ]
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4246",
+      "state": "open",
+      "updated_at": "2026-11-10T16:26:19Z",
+      "checked_at": "2026-12-21T03:34:32+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/Adhvikaa759/rich/pull/1"
+      ]
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4245",
+      "state": "open",
+      "updated_at": "2026-12-13T10:48:30Z",
+      "checked_at": "2026-12-21T03:34:32+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 80,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/Textualize/rich/pull/4287"
+      ]
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3863",
+      "state": "open",
+      "updated_at": "2026-12-20T14:36:27Z",
+      "checked_at": "2026-12-21T03:33:48+00:00",
+      "status": "deferred",
+      "reason": "unverified_issue_or_links",
+      "score": 80,
+      "pr_check": "unknown",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4283",
+      "state": "open",
+      "updated_at": "2026-12-11T13:41:27Z",
+      "checked_at": "2026-12-21T03:34:06+00:00",
+      "status": "deferred",
+      "reason": "unverified_issue_or_links",
+      "score": 75,
+      "pr_check": "unknown",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4280",
+      "state": "open",
+      "updated_at": "2026-12-07T08:51:49Z",
+      "checked_at": "2026-12-21T03:34:07+00:00",
+      "status": "deferred",
+      "reason": "unverified_issue_or_links",
+      "score": 75,
+      "pr_check": "unknown",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/515",
+      "state": "open",
+      "updated_at": "2026-11-24T00:24:07Z",
+      "checked_at": "2026-12-21T03:34:47+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/astanin/python-tabulate/pull/516"
+      ]
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4118",
+      "state": "open",
+      "updated_at": "2026-12-17T06:38:34Z",
+      "checked_at": "2026-12-21T03:33:41+00:00",
+      "status": "deferred",
+      "reason": "unverified_issue_or_links",
+      "score": 75,
+      "pr_check": "unknown",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1655",
+      "state": "open",
+      "updated_at": "2026-12-16T13:14:17Z",
+      "checked_at": "2026-12-21T03:34:59+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1668"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1638",
+      "state": "open",
+      "updated_at": "2026-12-09T08:35:51Z",
+      "checked_at": "2026-12-21T03:34:59+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1643"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1582",
+      "state": "open",
+      "updated_at": "2026-12-04T13:37:31Z",
+      "checked_at": "2026-12-21T03:35:01+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1601"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1159",
+      "state": "open",
+      "updated_at": "2026-12-14T14:38:23Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1426"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1981",
+      "state": "open",
+      "updated_at": "2026-12-14T09:13:59Z",
+      "checked_at": "2026-12-21T03:35:22+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1986",
+        "https://github.com/tqdm/tqdm/pull/1991"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1845",
+      "state": "open",
+      "updated_at": "2026-10-14T04:12:58Z",
+      "checked_at": "2026-12-21T03:35:24+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1846",
+        "https://github.com/tqdm/tqdm/pull/1869"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1798",
+      "state": "open",
+      "updated_at": "2026-08-19T19:11:26Z",
+      "checked_at": "2026-12-21T03:35:30+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1799"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1759",
+      "state": "open",
+      "updated_at": "2026-06-04T07:31:43Z",
+      "checked_at": "2026-12-21T03:35:32+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 75,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1772"
+      ]
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4258",
+      "state": "open",
+      "updated_at": "2026-11-13T17:12:11Z",
+      "checked_at": "2026-12-21T03:34:24+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/sparra2004/rich/pull/1"
+      ]
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/434",
+      "state": "open",
+      "updated_at": "2026-06-29T01:38:21Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/astanin/python-tabulate/pull/436",
+        "https://github.com/astanin/python-tabulate/pull/437",
+        "https://github.com/astanin/python-tabulate/pull/472"
+      ]
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/428",
+      "state": "open",
+      "updated_at": "2026-05-12T15:43:15Z",
+      "checked_at": "2026-12-21T03:34:52+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/astanin/python-tabulate/pull/431",
+        "https://github.com/astanin/python-tabulate/pull/473"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1827",
+      "state": "open",
+      "updated_at": "2026-09-10T10:26:28Z",
+      "checked_at": "2026-12-21T03:35:25+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1831",
+        "https://github.com/tqdm/tqdm/pull/1940"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1826",
+      "state": "open",
+      "updated_at": "2026-09-21T10:22:42Z",
+      "checked_at": "2026-12-21T03:35:25+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1829",
+        "https://github.com/tqdm/tqdm/pull/1897",
+        "https://github.com/tqdm/tqdm/pull/1969"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1812",
+      "state": "open",
+      "updated_at": "2026-09-03T10:16:36Z",
+      "checked_at": "2026-12-21T03:35:27+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1837"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1803",
+      "state": "open",
+      "updated_at": "2026-08-21T04:31:39Z",
+      "checked_at": "2026-12-21T03:35:28+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1820"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1801",
+      "state": "open",
+      "updated_at": "2026-08-20T13:14:22Z",
+      "checked_at": "2026-12-21T03:35:29+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 70,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1802"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1225",
+      "state": "open",
+      "updated_at": "2026-12-14T14:39:36Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 65,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1398"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/916",
+      "state": "open",
+      "updated_at": "2021-04-29T04:40:48Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 65,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/917"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/903",
+      "state": "open",
+      "updated_at": "2026-11-27T11:58:27Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 65,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1470"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/877",
+      "state": "open",
+      "updated_at": "2026-12-14T14:39:35Z",
+      "checked_at": "2026-12-21T03:35:07+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 65,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1398"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/860",
+      "state": "open",
+      "updated_at": "2026-12-14T14:44:08Z",
+      "checked_at": "2026-12-21T03:35:09+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 65,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1479"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/858",
+      "state": "open",
+      "updated_at": "2026-12-14T14:42:08Z",
+      "checked_at": "2026-12-21T03:35:09+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 65,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1478"
+      ]
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/508",
+      "state": "open",
+      "updated_at": "2026-11-17T12:08:31Z",
+      "checked_at": "2026-12-21T03:34:47+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/astanin/python-tabulate/pull/509"
+      ]
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/501",
+      "state": "open",
+      "updated_at": "2026-11-09T07:44:58Z",
+      "checked_at": "2026-12-21T03:34:47+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/astanin/python-tabulate/pull/502"
+      ]
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/499",
+      "state": "open",
+      "updated_at": "2026-11-09T07:42:50Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/astanin/python-tabulate/pull/500"
+      ]
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/494",
+      "state": "open",
+      "updated_at": "2026-11-02T18:40:00Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/astanin/python-tabulate/pull/504"
+      ]
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1080",
+      "state": "open",
+      "updated_at": "2022-10-17T16:15:16Z",
+      "checked_at": "2026-12-21T03:35:04+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/scrapinghub/dateparser/pull/1450"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1927",
+      "state": "open",
+      "updated_at": "2026-11-19T12:23:36Z",
+      "checked_at": "2026-12-21T03:35:22+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1930"
+      ]
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1791",
+      "state": "open",
+      "updated_at": "2026-08-21T02:49:49Z",
+      "checked_at": "2026-12-21T03:35:31+00:00",
+      "status": "excluded",
+      "reason": "linked_open_pr",
+      "score": 60,
+      "pr_check": "verified",
+      "open_prs": [
+        "https://github.com/tqdm/tqdm/pull/1792",
+        "https://github.com/tqdm/tqdm/pull/1793"
+      ]
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4290",
+      "state": "open",
+      "updated_at": "2026-12-19T11:22:11Z",
+      "checked_at": "2026-12-21T03:34:03+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4289",
+      "state": "open",
+      "updated_at": "2026-12-19T01:03:33Z",
+      "checked_at": "2026-12-21T03:34:03+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4285",
+      "state": "open",
+      "updated_at": "2026-12-14T09:40:57Z",
+      "checked_at": "2026-12-21T03:34:03+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4282",
+      "state": "open",
+      "updated_at": "2026-12-10T16:45:42Z",
+      "checked_at": "2026-12-21T03:34:07+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4272",
+      "state": "open",
+      "updated_at": "2026-12-03T12:35:30Z",
+      "checked_at": "2026-12-21T03:34:14+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4271",
+      "state": "open",
+      "updated_at": "2026-11-22T10:25:39Z",
+      "checked_at": "2026-12-21T03:34:14+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4266",
+      "state": "open",
+      "updated_at": "2026-12-11T14:54:56Z",
+      "checked_at": "2026-12-21T03:34:16+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4241",
+      "state": "open",
+      "updated_at": "2026-11-05T05:05:53Z",
+      "checked_at": "2026-12-21T03:34:36+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4240",
+      "state": "open",
+      "updated_at": "2026-11-01T10:30:44Z",
+      "checked_at": "2026-12-21T03:34:36+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/Textualize/rich/issues/4235",
+      "state": "open",
+      "updated_at": "2026-10-14T03:11:02Z",
+      "checked_at": "2026-12-21T03:34:40+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/534",
+      "state": "open",
+      "updated_at": "2026-12-19T17:03:08Z",
+      "checked_at": "2026-12-21T03:34:47+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/510",
+      "state": "open",
+      "updated_at": "2026-11-20T23:57:10Z",
+      "checked_at": "2026-12-21T03:34:47+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/488",
+      "state": "open",
+      "updated_at": "2026-11-01T01:36:12Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/481",
+      "state": "open",
+      "updated_at": "2026-10-25T00:45:44Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/478",
+      "state": "open",
+      "updated_at": "2026-10-29T01:05:02Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/476",
+      "state": "open",
+      "updated_at": "2026-10-22T12:28:06Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/464",
+      "state": "open",
+      "updated_at": "2026-10-03T15:03:41Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/460",
+      "state": "open",
+      "updated_at": "2026-10-02T10:31:34Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/448",
+      "state": "open",
+      "updated_at": "2026-09-11T13:41:11Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/441",
+      "state": "open",
+      "updated_at": "2026-08-23T08:12:07Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/440",
+      "state": "open",
+      "updated_at": "2026-08-22T13:08:09Z",
+      "checked_at": "2026-12-21T03:34:50+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/430",
+      "state": "open",
+      "updated_at": "2026-05-18T21:47:33Z",
+      "checked_at": "2026-12-21T03:34:52+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/429",
+      "state": "open",
+      "updated_at": "2026-05-15T12:55:41Z",
+      "checked_at": "2026-12-21T03:34:52+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/359",
+      "state": "open",
+      "updated_at": "2026-03-05T10:28:09Z",
+      "checked_at": "2026-12-21T03:34:52+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/358",
+      "state": "open",
+      "updated_at": "2026-03-05T11:32:58Z",
+      "checked_at": "2026-12-21T03:34:52+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/357",
+      "state": "open",
+      "updated_at": "2026-03-05T11:33:31Z",
+      "checked_at": "2026-12-21T03:34:52+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/354",
+      "state": "open",
+      "updated_at": "2026-03-10T10:30:44Z",
+      "checked_at": "2026-12-21T03:34:52+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/336",
+      "state": "open",
+      "updated_at": "2026-03-05T14:03:30Z",
+      "checked_at": "2026-12-21T03:34:52+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/309",
+      "state": "open",
+      "updated_at": "2026-03-09T14:32:38Z",
+      "checked_at": "2026-12-21T03:34:53+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/303",
+      "state": "open",
+      "updated_at": "2023-12-20T14:34:19Z",
+      "checked_at": "2026-12-21T03:34:53+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/301",
+      "state": "open",
+      "updated_at": "2023-11-19T10:38:03Z",
+      "checked_at": "2026-12-21T03:34:53+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/298",
+      "state": "open",
+      "updated_at": "2024-04-26T02:02:08Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/297",
+      "state": "open",
+      "updated_at": "2024-02-23T06:36:39Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/294",
+      "state": "open",
+      "updated_at": "2023-10-17T00:46:04Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/291",
+      "state": "open",
+      "updated_at": "2023-09-15T05:52:29Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/290",
+      "state": "open",
+      "updated_at": "2023-09-15T08:29:38Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/286",
+      "state": "open",
+      "updated_at": "2023-08-24T21:40:55Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/285",
+      "state": "open",
+      "updated_at": "2023-08-23T10:16:56Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/284",
+      "state": "open",
+      "updated_at": "2023-08-13T14:36:51Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/283",
+      "state": "open",
+      "updated_at": "2023-08-10T18:36:59Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/281",
+      "state": "open",
+      "updated_at": "2025-01-19T06:25:30Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/278",
+      "state": "open",
+      "updated_at": "2023-07-30T16:55:30Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/273",
+      "state": "open",
+      "updated_at": "2023-06-14T13:02:46Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/272",
+      "state": "open",
+      "updated_at": "2023-06-14T12:10:04Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/270",
+      "state": "open",
+      "updated_at": "2023-05-31T09:43:04Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/astanin/python-tabulate/issues/269",
+      "state": "open",
+      "updated_at": "2023-05-30T01:08:26Z",
+      "checked_at": "2026-12-21T03:34:55+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4179",
+      "state": "open",
+      "updated_at": "2026-12-20T19:09:51Z",
+      "checked_at": "2026-12-21T03:33:38+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4172",
+      "state": "open",
+      "updated_at": "2026-12-20T05:36:20Z",
+      "checked_at": "2026-12-21T03:33:38+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4171",
+      "state": "open",
+      "updated_at": "2026-12-20T05:35:32Z",
+      "checked_at": "2026-12-21T03:33:38+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4148",
+      "state": "open",
+      "updated_at": "2026-12-19T01:57:05Z",
+      "checked_at": "2026-12-21T03:33:39+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4147",
+      "state": "open",
+      "updated_at": "2026-12-17T22:23:43Z",
+      "checked_at": "2026-12-21T03:33:39+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4133",
+      "state": "open",
+      "updated_at": "2026-12-19T02:57:06Z",
+      "checked_at": "2026-12-21T03:33:41+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4131",
+      "state": "open",
+      "updated_at": "2026-12-17T14:13:13Z",
+      "checked_at": "2026-12-21T03:33:41+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4128",
+      "state": "open",
+      "updated_at": "2026-12-16T14:12:27Z",
+      "checked_at": "2026-12-21T03:33:41+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4126",
+      "state": "open",
+      "updated_at": "2026-12-16T10:28:18Z",
+      "checked_at": "2026-12-21T03:33:41+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4114",
+      "state": "open",
+      "updated_at": "2026-12-15T06:25:08Z",
+      "checked_at": "2026-12-21T03:33:43+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4066",
+      "state": "open",
+      "updated_at": "2026-12-12T05:26:46Z",
+      "checked_at": "2026-12-21T03:33:44+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4065",
+      "state": "open",
+      "updated_at": "2026-12-15T03:51:16Z",
+      "checked_at": "2026-12-21T03:33:44+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3994",
+      "state": "open",
+      "updated_at": "2026-12-08T10:07:00Z",
+      "checked_at": "2026-12-21T03:33:44+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3992",
+      "state": "open",
+      "updated_at": "2026-12-08T13:24:54Z",
+      "checked_at": "2026-12-21T03:33:44+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3985",
+      "state": "open",
+      "updated_at": "2026-12-16T21:57:23Z",
+      "checked_at": "2026-12-21T03:33:44+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3956",
+      "state": "open",
+      "updated_at": "2026-12-11T09:18:23Z",
+      "checked_at": "2026-12-21T03:33:44+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3945",
+      "state": "open",
+      "updated_at": "2026-12-12T19:24:30Z",
+      "checked_at": "2026-12-21T03:33:45+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3944",
+      "state": "open",
+      "updated_at": "2026-12-11T15:58:40Z",
+      "checked_at": "2026-12-21T03:33:45+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3881",
+      "state": "open",
+      "updated_at": "2026-11-21T18:01:44Z",
+      "checked_at": "2026-12-21T03:33:47+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3866",
+      "state": "open",
+      "updated_at": "2026-12-20T14:36:24Z",
+      "checked_at": "2026-12-21T03:33:48+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3836",
+      "state": "open",
+      "updated_at": "2026-11-19T19:37:26Z",
+      "checked_at": "2026-12-21T03:33:51+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3811",
+      "state": "open",
+      "updated_at": "2026-12-20T14:36:30Z",
+      "checked_at": "2026-12-21T03:33:53+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3792",
+      "state": "open",
+      "updated_at": "2026-11-15T19:23:14Z",
+      "checked_at": "2026-12-21T03:33:53+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/3791",
+      "state": "open",
+      "updated_at": "2026-11-15T19:23:21Z",
+      "checked_at": "2026-12-21T03:33:53+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/pyexcel/pyexcel/issues/293",
+      "state": "open",
+      "updated_at": "2026-08-04T08:40:26Z",
+      "checked_at": "2026-12-21T03:35:16+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/pyexcel/pyexcel/issues/292",
+      "state": "open",
+      "updated_at": "2026-08-04T08:40:48Z",
+      "checked_at": "2026-12-21T03:35:16+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/pyexcel/pyexcel/issues/258",
+      "state": "open",
+      "updated_at": "2026-12-03T04:53:07Z",
+      "checked_at": "2026-12-21T03:35:19+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/pyexcel/pyexcel/issues/198",
+      "state": "open",
+      "updated_at": "2026-08-04T08:43:12Z",
+      "checked_at": "2026-12-21T03:35:19+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/pyexcel/pyexcel/issues/193",
+      "state": "open",
+      "updated_at": "2020-02-10T18:07:17Z",
+      "checked_at": "2026-12-21T03:35:19+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/pyexcel/pyexcel/issues/102",
+      "state": "open",
+      "updated_at": "2020-04-21T21:57:28Z",
+      "checked_at": "2026-12-21T03:35:19+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1672",
+      "state": "open",
+      "updated_at": "2026-12-17T07:36:33Z",
+      "checked_at": "2026-12-21T03:34:59+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1670",
+      "state": "open",
+      "updated_at": "2026-12-17T04:22:26Z",
+      "checked_at": "2026-12-21T03:34:59+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1663",
+      "state": "open",
+      "updated_at": "2026-12-15T11:06:38Z",
+      "checked_at": "2026-12-21T03:34:59+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1637",
+      "state": "open",
+      "updated_at": "2026-12-09T08:35:49Z",
+      "checked_at": "2026-12-21T03:34:59+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1629",
+      "state": "open",
+      "updated_at": "2026-12-14T16:32:28Z",
+      "checked_at": "2026-12-21T03:34:59+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1590",
+      "state": "open",
+      "updated_at": "2026-11-24T06:52:49Z",
+      "checked_at": "2026-12-21T03:35:01+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1543",
+      "state": "open",
+      "updated_at": "2026-10-12T21:03:50Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1500",
+      "state": "open",
+      "updated_at": "2026-12-14T14:41:41Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1367",
+      "state": "open",
+      "updated_at": "2026-12-14T14:39:55Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1290",
+      "state": "open",
+      "updated_at": "2026-09-23T08:12:47Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1265",
+      "state": "open",
+      "updated_at": "2025-04-05T22:46:42Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1229",
+      "state": "open",
+      "updated_at": "2024-06-12T10:32:10Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1209",
+      "state": "open",
+      "updated_at": "2026-09-23T12:26:31Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1186",
+      "state": "open",
+      "updated_at": "2026-11-04T07:31:52Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1166",
+      "state": "open",
+      "updated_at": "2026-12-14T14:38:04Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1163",
+      "state": "open",
+      "updated_at": "2026-12-14T14:39:16Z",
+      "checked_at": "2026-12-21T03:35:02+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1119",
+      "state": "open",
+      "updated_at": "2026-12-14T14:41:57Z",
+      "checked_at": "2026-12-21T03:35:04+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1070",
+      "state": "open",
+      "updated_at": "2026-12-14T14:38:04Z",
+      "checked_at": "2026-12-21T03:35:04+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1063",
+      "state": "open",
+      "updated_at": "2022-06-20T05:24:17Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1031",
+      "state": "open",
+      "updated_at": "2021-12-23T11:56:41Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1024",
+      "state": "open",
+      "updated_at": "2021-12-22T22:32:28Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/1011",
+      "state": "open",
+      "updated_at": "2023-12-21T09:50:59Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/968",
+      "state": "open",
+      "updated_at": "2026-12-14T14:38:42Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/959",
+      "state": "open",
+      "updated_at": "2021-08-08T21:36:18Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/952",
+      "state": "open",
+      "updated_at": "2021-07-27T20:55:43Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/933",
+      "state": "open",
+      "updated_at": "2026-12-16T11:19:37Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/924",
+      "state": "open",
+      "updated_at": "2026-12-09T08:02:49Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/921",
+      "state": "open",
+      "updated_at": "2026-11-25T14:59:13Z",
+      "checked_at": "2026-12-21T03:35:06+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/898",
+      "state": "open",
+      "updated_at": "2021-03-29T09:44:19Z",
+      "checked_at": "2026-12-21T03:35:07+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/889",
+      "state": "open",
+      "updated_at": "2021-03-01T18:31:45Z",
+      "checked_at": "2026-12-21T03:35:07+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/871",
+      "state": "open",
+      "updated_at": "2021-01-31T06:23:27Z",
+      "checked_at": "2026-12-21T03:35:09+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapinghub/dateparser/issues/862",
+      "state": "open",
+      "updated_at": "2021-02-21T16:36:38Z",
+      "checked_at": "2026-12-21T03:35:09+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/issues/73",
+      "state": "open",
+      "updated_at": "2023-11-16T14:26:43Z",
+      "checked_at": "2026-12-21T03:35:14+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/issues/45",
+      "state": "open",
+      "updated_at": "2026-12-03T18:07:06Z",
+      "checked_at": "2026-12-21T03:35:14+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/issues/38",
+      "state": "open",
+      "updated_at": "2021-02-21T16:29:20Z",
+      "checked_at": "2026-12-21T03:35:14+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/issues/37",
+      "state": "open",
+      "updated_at": "2021-02-21T16:28:01Z",
+      "checked_at": "2026-12-21T03:35:14+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/issues/35",
+      "state": "open",
+      "updated_at": "2021-02-21T16:22:52Z",
+      "checked_at": "2026-12-21T03:35:14+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/issues/31",
+      "state": "open",
+      "updated_at": "2021-02-21T16:20:49Z",
+      "checked_at": "2026-12-21T03:35:14+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/issues/30",
+      "state": "open",
+      "updated_at": "2021-02-21T16:19:00Z",
+      "checked_at": "2026-12-21T03:35:14+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/issues/14",
+      "state": "open",
+      "updated_at": "2020-08-16T08:03:13Z",
+      "checked_at": "2026-12-21T03:35:14+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1987",
+      "state": "open",
+      "updated_at": "2026-12-16T01:58:57Z",
+      "checked_at": "2026-12-21T03:35:22+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1955",
+      "state": "open",
+      "updated_at": "2026-12-06T15:17:21Z",
+      "checked_at": "2026-12-21T03:35:22+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1891",
+      "state": "open",
+      "updated_at": "2026-10-22T14:56:15Z",
+      "checked_at": "2026-12-21T03:35:24+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1873",
+      "state": "open",
+      "updated_at": "2026-10-16T18:46:03Z",
+      "checked_at": "2026-12-21T03:35:24+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1864",
+      "state": "open",
+      "updated_at": "2026-10-04T08:20:25Z",
+      "checked_at": "2026-12-21T03:35:24+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1858",
+      "state": "open",
+      "updated_at": "2026-10-23T11:08:40Z",
+      "checked_at": "2026-12-21T03:35:24+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1856",
+      "state": "open",
+      "updated_at": "2026-12-07T21:28:21Z",
+      "checked_at": "2026-12-21T03:35:24+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1847",
+      "state": "open",
+      "updated_at": "2026-09-26T15:50:32Z",
+      "checked_at": "2026-12-21T03:35:24+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1814",
+      "state": "open",
+      "updated_at": "2026-09-03T21:55:50Z",
+      "checked_at": "2026-12-21T03:35:27+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1811",
+      "state": "open",
+      "updated_at": "2026-09-03T10:00:23Z",
+      "checked_at": "2026-12-21T03:35:27+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1806",
+      "state": "open",
+      "updated_at": "2026-08-28T07:38:26Z",
+      "checked_at": "2026-12-21T03:35:28+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1794",
+      "state": "open",
+      "updated_at": "2026-08-25T17:24:29Z",
+      "checked_at": "2026-12-21T03:35:31+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1770",
+      "state": "open",
+      "updated_at": "2026-07-07T12:14:30Z",
+      "checked_at": "2026-12-21T03:35:32+00:00",
+      "status": "excluded",
+      "reason": "outside_functional_scope",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1745",
+      "state": "open",
+      "updated_at": "2026-04-17T22:36:54Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1744",
+      "state": "open",
+      "updated_at": "2026-04-13T23:43:26Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1743",
+      "state": "open",
+      "updated_at": "2026-11-09T02:16:46Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1735",
+      "state": "open",
+      "updated_at": "2026-04-04T14:19:19Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1734",
+      "state": "open",
+      "updated_at": "2026-04-03T16:46:13Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1733",
+      "state": "open",
+      "updated_at": "2026-04-02T12:51:58Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "excluded",
+      "reason": "insufficient_reproduction_clues",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1731",
+      "state": "open",
+      "updated_at": "2026-03-30T15:08:25Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1730",
+      "state": "open",
+      "updated_at": "2026-03-26T18:09:16Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1729",
+      "state": "open",
+      "updated_at": "2026-09-16T15:14:16Z",
+      "checked_at": "2026-12-21T03:35:35+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1726",
+      "state": "open",
+      "updated_at": "2026-03-24T17:51:35Z",
+      "checked_at": "2026-12-21T03:35:36+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1723",
+      "state": "open",
+      "updated_at": "2026-03-15T08:44:59Z",
+      "checked_at": "2026-12-21T03:35:36+00:00",
+      "status": "excluded",
+      "reason": "docs_feature_or_discussion",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1721",
+      "state": "open",
+      "updated_at": "2026-03-03T05:12:10Z",
+      "checked_at": "2026-12-21T03:35:36+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1702",
+      "state": "open",
+      "updated_at": "2026-01-27T04:46:10Z",
+      "checked_at": "2026-12-21T03:35:36+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1687",
+      "state": "open",
+      "updated_at": "2025-11-24T06:06:17Z",
+      "checked_at": "2026-12-21T03:35:36+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1685",
+      "state": "open",
+      "updated_at": "2025-09-15T18:09:18Z",
+      "checked_at": "2026-12-21T03:35:36+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1683",
+      "state": "open",
+      "updated_at": "2026-07-15T01:56:46Z",
+      "checked_at": "2026-12-21T03:35:36+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1678",
+      "state": "open",
+      "updated_at": "2025-08-08T10:57:13Z",
+      "checked_at": "2026-12-21T03:35:36+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    },
+    {
+      "url": "https://github.com/tqdm/tqdm/issues/1575",
+      "state": "open",
+      "updated_at": "2024-04-27T03:02:00Z",
+      "checked_at": "2026-12-21T03:36:04+00:00",
+      "status": "excluded",
+      "reason": "no_clear_defect",
+      "score": 0,
+      "pr_check": "not_required",
+      "open_prs": []
+    }
+  ]
+}

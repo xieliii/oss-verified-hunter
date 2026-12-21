@@ -1,0 +1,58 @@
+{
+  "url": "https://github.com/scrapy/itemloaders/issues/73",
+  "number": 73,
+  "title": "if the value is 0 (int) it will be set to None",
+  "state": "OPEN",
+  "observed_at": "2026-12-21T02:40:43.344587+00:00",
+  "linked_prs": [],
+  "closing_prs": [
+    {
+      "url": "https://github.com/scrapy/itemloaders/pull/113",
+      "state": "CLOSED"
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/pull/128",
+      "state": "CLOSED"
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/pull/139",
+      "state": "CLOSED"
+    },
+    {
+      "url": "https://github.com/scrapy/itemloaders/pull/141",
+      "state": "CLOSED"
+    }
+  ],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/scrapy/itemloaders/issues/73#issuecomment-1647695868"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/scrapy/itemloaders/issues/73#issuecomment-1649491143"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/scrapy/itemloaders/issues/73#issuecomment-1649520783"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/scrapy/itemloaders/issues/73#issuecomment-1652133515"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/scrapy/itemloaders/issues/73#issuecomment-1653191150"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/scrapy/itemloaders/issues/73#issuecomment-1653200298"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/scrapy/itemloaders/issues/73#issuecomment-1814461571"
+    }
+  ],
+  "snapshot_sha256": "83b9a7f9720841a64592882149606fd510a8f1e1e1cedc848947dc11abc09f5c"
+}

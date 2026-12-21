@@ -1,0 +1,47 @@
+diff --git a/dateparser/search/search.py b/dateparser/search/search.py
+index 3d1a6b5..a19b568 100644
+--- a/dateparser/search/search.py
++++ b/dateparser/search/search.py
+@@ -332,15 +332,17 @@ class _ExactLanguageSearch:
+         possible_substrings_splits: Sequence[list[str]],
+     ) -> tuple[list[tuple[DateData, bool]], list[str]]:
+         rating: list[list[float]] = []
++        unparsed: list[list[str]] = []
+         for i in range(len(possible_parsed_splits)):
+             num_substrings = len(possible_substrings_splits[i])
+             num_substrings_without_digits = 0
+-            not_parsed = 0
++            unparsed.append([])
+             for j, item in enumerate(possible_parsed_splits[i]):
+                 if item[0]["date_obj"] is None:
+-                    not_parsed += 1
++                    unparsed[i].append(possible_substrings_splits[i][j])
+                 if not any(char.isdigit() for char in possible_substrings_splits[i][j]):
+                     num_substrings_without_digits += 1
++            not_parsed = len(unparsed[i])
+             rating.append(
+                 [
+                     num_substrings,
+@@ -352,9 +354,19 @@ class _ExactLanguageSearch:
+                     else (float(num_substrings_without_digits) / float(num_substrings)),
+                 ]
+             )
+-            best_index, _best_rating = min(
+-                enumerate(rating), key=lambda p: (p[1][1], p[1][0], p[1][2])
+-            )
++        best_index, _best_rating = min(
++            enumerate(rating), key=lambda p: (p[1][1], p[1][0], p[1][2])
++        )
++        # Splitting a date into a month and year lowers the fraction of
++        # unparsed parts even when it leaves exactly the same text unparsed.
++        # Prefer fewer fragments in that case, retaining at least one date.
++        if unparsed[best_index]:
++            for i, parts in enumerate(unparsed):
++                if (
++                    parts == unparsed[best_index]
++                    and len(parts) < rating[i][0] < rating[best_index][0]
++                ):
++                    best_index = i
+         return (
+             possible_parsed_splits[best_index],
+             possible_substrings_splits[best_index],

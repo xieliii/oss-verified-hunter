@@ -1,0 +1,42 @@
+diff --git a/tqdm/std.py b/tqdm/std.py
+index 4930ead..4792b90 100644
+--- a/tqdm/std.py
++++ b/tqdm/std.py
+@@ -434,6 +434,15 @@ class tqdm(Comparable):
+         n = str(n)
+         return f if len(f) < len(n) else n
+ 
++    @staticmethod
++    def _format_scaled_count(value):
++        """Round fractional counts without hiding small steps."""
++        if isinstance(value, float):
++            if 0 < abs(value) < 0.001:
++                return tqdm.format_num(value)
++            value = round(value, 3)
++        return str(value)
++
+     @staticmethod
+     def status_printer(file):
+         """
+@@ -536,7 +545,10 @@ class tqdm(Comparable):
+             total = None
+ 
+         # apply custom scale if necessary
++        format_count = str
+         if unit_scale and unit_scale not in (True, 1):
++            if isinstance(unit_scale, float) and not unit_scale.is_integer():
++                format_count = tqdm._format_scaled_count
+             if total:
+                 total *= unit_scale
+             n *= unit_scale
+@@ -563,8 +575,8 @@ class tqdm(Comparable):
+             n_fmt = format_sizeof(n, divisor=unit_divisor)
+             total_fmt = format_sizeof(total, divisor=unit_divisor) if total is not None else '?'
+         else:
+-            n_fmt = str(n)
+-            total_fmt = str(total) if total is not None else '?'
++            n_fmt = format_count(n)
++            total_fmt = format_count(total) if total is not None else '?'
+ 
+         try:
+             postfix = ', ' + postfix if postfix else ''

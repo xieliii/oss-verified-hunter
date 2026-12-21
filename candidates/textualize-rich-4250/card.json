@@ -1,0 +1,89 @@
+{
+  "url": "https://github.com/Textualize/rich/issues/4250",
+  "base": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+  "red": {
+    "passed": 1,
+    "skipped": 0,
+    "failures": [
+      "test_issue_4250::test_character_count_does_not_change_buffering",
+      "test_issue_4250::test_write_reports_input_character_count[\\u754c\\U0001f642]",
+      "test_issue_4250::test_write_reports_input_character_count[a\\nb]",
+      "test_issue_4250::test_write_reports_input_character_count[abc]",
+      "test_issue_4250::test_write_reports_input_character_count[hello\\n]"
+    ],
+    "errors": [],
+    "matched": [
+      "test_issue_4250::test_write_reports_input_character_count[a\\nb]",
+      "test_issue_4250::test_write_reports_input_character_count[abc]"
+    ],
+    "signatures": [
+      "661efb5b1ec57dbc3f4597847e17050e274cb9dcef450a3c0972f7be8d2a38d9",
+      "81c400bb12580a4ddad4ca2d7feefe7dcf9fb268e5e464bdc9fe7b09338e832e",
+      "99122500662bb4b840f9737cbe161e8db6712b9f568654cb6c853305e39ac50c",
+      "cdf4915173d92680366fa2523dac8407e6f48fe607365c95323b837e8ef8d5d7",
+      "ffb340adb841beda25f7b071dd541179f0ef445e55ce66c288fae4d99c046dd2"
+    ],
+    "tests": 6
+  },
+  "status": "accepted",
+  "attempts": 1,
+  "green": {
+    "passed": 6,
+    "skipped": 0,
+    "failures": [],
+    "errors": [],
+    "matched": [],
+    "signatures": [],
+    "tests": 6
+  },
+  "regression": {
+    "passed": 54,
+    "skipped": 0,
+    "failures": [],
+    "errors": [],
+    "matched": [],
+    "signatures": [],
+    "tests": 54
+  },
+  "checks": [
+    [
+      "black",
+      "--check",
+      "."
+    ],
+    [
+      "mypy",
+      "-p",
+      "rich",
+      "--no-incremental"
+    ],
+    [
+      "isort",
+      "--check-only",
+      "--profile",
+      "black",
+      "rich/file_proxy.py",
+      "tests/test_issue_4250.py"
+    ]
+  ],
+  "critic": {
+    "score": 100,
+    "reasons": [],
+    "added": 2,
+    "removed": 1,
+    "files": [
+      "rich/file_proxy.py"
+    ]
+  },
+  "review": {
+    "reviewer": "OpenAI Codex, separate review of the earlier local patch",
+    "decision": "accept",
+    "fingerprint": "283d1a9b4a1151c1590bf1a114e1763436e3d0ae61b394f92613d1e2d19eb582",
+    "root_cause": "FileProxy.write rebinds text to the remaining input while splitting lines, then reports the length of the exhausted remainder.",
+    "compatibility": "The original type check precedes len. The decoder, buffering, line splitting, flush and exception paths are unchanged.",
+    "boundaries": "Empty, non-ASCII, trailing newline, multiple writes spanning a line, multiple lines and a buffered tail are exercised. Upstream tests cover invalid bytes.",
+    "residual_risk": "A caller working around the old zero return will observe the corrected character count. The return value does not imply a flush."
+  },
+  "patch": "textualize-rich-4250.patch",
+  "sha256": "c1b48e142fb9c2436809e37187e66b4b9a983cf7abee5e76f23633465ffcdf2c"
+}

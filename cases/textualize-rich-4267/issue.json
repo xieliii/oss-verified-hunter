@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/Textualize/rich/issues/4267",
+  "number": 4267,
+  "title": "[BUG] emoji_variant is ignored when markup contains tags",
+  "state": "OPEN",
+  "observed_at": "2026-11-30T16:37:00.917751+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "LabeledEvent",
+      "url": null
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/Textualize/rich/issues/4267#issuecomment-7041948801"
+    }
+  ],
+  "snapshot_sha256": "07d60a826acbad34d40c1036bf8165e404c172380285420cdfc4ad6df2423db6"
+}

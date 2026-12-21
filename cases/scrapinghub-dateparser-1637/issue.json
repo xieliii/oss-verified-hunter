@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/scrapinghub/dateparser/issues/1637",
+  "number": 1637,
+  "title": "search_dates breaks a list of full dates into months and years after a word like \"day\"",
+  "state": "OPEN",
+  "observed_at": "2026-12-21T02:40:39.423025+00:00",
+  "linked_prs": [],
+  "closing_prs": [
+    {
+      "url": "https://github.com/scrapinghub/dateparser/pull/1654",
+      "state": "CLOSED"
+    }
+  ],
+  "timeline_complete": true,
+  "timeline": [],
+  "snapshot_sha256": "67c23f4c67f578a60c9b7dd26bae4115b44a671a72da15bab7ce179bdb1b1711"
+}

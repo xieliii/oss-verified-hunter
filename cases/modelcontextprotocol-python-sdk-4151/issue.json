@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4151",
+  "number": 4151,
+  "title": "Prompt.render() wraps non-list/tuple Sequence returns (e.g. deque) as JSON text",
+  "state": "OPEN",
+  "observed_at": "2026-12-21T03:22:22.887458+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4151#issuecomment-7831126183"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4151#issuecomment-7837217676"
+    }
+  ],
+  "snapshot_sha256": "4747a5c4a99b1b147f2b52bcc7f35b8f846c72fd57f5d8c66ceefbd479bab3da"
+}

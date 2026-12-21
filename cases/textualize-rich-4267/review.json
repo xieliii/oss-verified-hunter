@@ -1,0 +1,9 @@
+{
+  "reviewer": "OpenAI Codex, separate review of the earlier local patch",
+  "decision": "reject",
+  "fingerprint": "5bed02aa6a29b5383ea91e637c3bf5000429a643b781e4c1276b1a08bd6f9923",
+  "root_cause": "The markup parser omitted the default emoji variant when rendering each tagged text segment.",
+  "compatibility": "Only the tagged path now supplies the existing default argument. Explicit per-emoji suffixes still win, and emoji=False still bypasses replacement.",
+  "boundaries": "Both presentation selectors, no selector, disabled emoji, a local text override and the styled span offsets next to an unstyled emoji are exercised.",
+  "residual_risk": "Three extra tests fail on the initial solution. An alias containing an embedded final selector receives two selectors."
+}

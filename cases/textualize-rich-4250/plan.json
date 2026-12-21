@@ -1,0 +1,48 @@
+{
+  "repo": "Textualize/rich",
+  "number": 4250,
+  "base": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+  "python": "3.12",
+  "test_path": "tests/test_issue_4250.py",
+  "failure": "assert 0 == 3",
+  "regression": [
+    "tests/test_file_proxy.py",
+    "tests/test_live.py",
+    "tests/test_progress.py"
+  ],
+  "checks": [
+    [
+      "black",
+      "--check",
+      "."
+    ],
+    [
+      "mypy",
+      "-p",
+      "rich",
+      "--no-incremental"
+    ],
+    [
+      "isort",
+      "--check-only",
+      "--profile",
+      "black",
+      "rich/file_proxy.py",
+      "tests/test_issue_4250.py"
+    ]
+  ],
+  "source_files": [
+    "rich/file_proxy.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "{python}",
+      "-r",
+      "{case}/requirements.txt"
+    ]
+  ]
+}

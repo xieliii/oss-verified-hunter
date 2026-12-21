@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/tqdm/tqdm/issues/1575",
+  "number": 1575,
+  "title": "unable to set format for numbers with unit_scale",
+  "state": "OPEN",
+  "observed_at": "2026-12-21T02:45:21.550837+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [],
+  "snapshot_sha256": "54d9f8173d3fb588c47c837d7068fff87e9d328743bdf2867347731db8f55e68"
+}

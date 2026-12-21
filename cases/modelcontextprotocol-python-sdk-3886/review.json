@@ -1,0 +1,9 @@
+{
+  "reviewer": "OpenAI Codex, independent read of the candidate, caller and replay outputs",
+  "fingerprint": "9fbf4c767489a13fa5d4e193ae93b185fc557b100336035e7e95c57ad8ef7763",
+  "decision": "reject",
+  "root_cause": "The scalar annotation path does not include many Pydantic-serializable scalar types and can generate no model.",
+  "compatibility": "This experimental allowlist only wraps Enum, Decimal and date. It does not establish the desired fallback for all annotated classes.",
+  "boundaries": "The three tests exercise JSON values, trailing decimal zeroes and ISO calendar dates. The issue also reports failures for other types.",
+  "residual_risk": "This patch would only partially address the issue. The output contract and wider compatibility remain open."
+}

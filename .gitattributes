@@ -1,0 +1,6 @@
+# Review digests cover the exact case inputs, even on a CRLF checkout.
+*.json text eol=lf
+*.py text eol=lf
+requirements.txt text eol=lf
+# Blank context lines in a unified diff contain a mandatory leading space.
+*.patch -text whitespace=-blank-at-eol,-blank-at-eof

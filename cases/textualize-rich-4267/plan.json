@@ -1,0 +1,51 @@
+{
+  "repo": "Textualize/rich",
+  "number": 4267,
+  "base": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+  "python": "3.12",
+  "test_path": "tests/test_issue_4267.py",
+  "failure": "'⚠' == '⚠️'",
+  "regression": [
+    "tests/test_markup.py",
+    "tests/test_emoji.py",
+    "tests/test_text.py",
+    "tests/test_console.py"
+  ],
+  "checks": [
+    [
+      "black",
+      "--check",
+      "."
+    ],
+    [
+      "mypy",
+      "-p",
+      "rich",
+      "--no-incremental"
+    ],
+    [
+      "isort",
+      "--check-only",
+      "--profile",
+      "black",
+      "rich/markup.py",
+      "tests/test_issue_4267.py",
+      "rich/_emoji_replace.py"
+    ]
+  ],
+  "source_files": [
+    "rich/markup.py",
+    "rich/_emoji_replace.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "{python}",
+      "-r",
+      "{case}/requirements.txt"
+    ]
+  ]
+}

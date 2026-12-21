@@ -1,0 +1,9 @@
+{
+  "reviewer": "OpenAI Codex, independent review with 20 additional precision comparisons",
+  "decision": "reject",
+  "fingerprint": "8262ea44334572bdd50b711c1f7b59b6169a0636cec56cd53bf348d70e973420",
+  "root_cause": "A fractional multiplier goes through str(float), exposing long decimals. The issue does not specify a rounding policy.",
+  "compatibility": "A fixed three-decimal default would change every custom fractional scale even when the existing raw fields work.",
+  "boundaries": "With 11 of 12 steps and unit_scale=0.0001 the display becomes 0.001/0.001 at 92%. Four out of twenty targeted samples lose the visible difference between the counts.",
+  "residual_risk": "The change can make unfinished work look complete. Reject this default; explicit n and total format specifiers remain available."
+}

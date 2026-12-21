@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/Textualize/rich/issues/4254",
+  "number": 4254,
+  "title": "[BUG] Panel.fit cuts off the subtitle when it is wider than the content",
+  "state": "OPEN",
+  "observed_at": "2026-11-30T16:37:00.917724+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/Textualize/rich/issues/4254#issuecomment-6720139336"
+    }
+  ],
+  "snapshot_sha256": "b0b8690be1272b55434899c012ad3d1c2af5876d9eee1f194b61f2015ca870cc"
+}

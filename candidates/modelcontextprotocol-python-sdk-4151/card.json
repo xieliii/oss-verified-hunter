@@ -1,0 +1,80 @@
+{
+  "url": "https://github.com/modelcontextprotocol/python-sdk/issues/4151",
+  "base": "159edd355ced5c9be0ae6f3b8a51981e71af9a8e",
+  "red": {
+    "passed": 0,
+    "skipped": 0,
+    "failures": [
+      "tests.server.mcpserver.prompts.test_issue_4151::test_empty_prompt_deque_renders_no_messages",
+      "tests.server.mcpserver.prompts.test_issue_4151::test_prompt_deque_preserves_message_roles_and_order"
+    ],
+    "errors": [],
+    "matched": [
+      "tests.server.mcpserver.prompts.test_issue_4151::test_prompt_deque_preserves_message_roles_and_order"
+    ],
+    "signatures": [
+      "0a5aefb6934f7af2823f497044f938da5c63859ea662415c2444826f3a1e4b80",
+      "0aa6c1e2d810c6a382ed00ad5cd9a9bfc8f68eb6250223f3eb790b4aea62187f"
+    ],
+    "tests": 2
+  },
+  "status": "accepted",
+  "attempts": 1,
+  "green": {
+    "passed": 2,
+    "skipped": 0,
+    "failures": [],
+    "errors": [],
+    "matched": [],
+    "signatures": [],
+    "tests": 2
+  },
+  "regression": {
+    "passed": 29,
+    "skipped": 0,
+    "failures": [],
+    "errors": [],
+    "matched": [],
+    "signatures": [],
+    "tests": 29
+  },
+  "checks": [
+    [
+      "ruff",
+      "check",
+      "."
+    ],
+    [
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    [
+      "pyright",
+      "--outputjson",
+      "src/mcp/server/mcpserver/prompts/base.py",
+      "tests/server/mcpserver/prompts/test_issue_4151.py"
+    ]
+  ],
+  "critic": {
+    "score": 100,
+    "reasons": [],
+    "added": 2,
+    "removed": 2,
+    "files": [
+      "src/mcp/server/mcpserver/prompts/base.py"
+    ]
+  },
+  "review": {
+    "reviewer": "OpenAI Codex, independent read of the candidate, caller and replay outputs",
+    "fingerprint": "628c58443830f20b54c9f94b173c11c3a2039312c685de801c5f7746e6fc765d",
+    "decision": "accept",
+    "root_cause": "The public return type allows a Sequence of messages. The renderer treated only list and tuple as multi-message returns and serialized a deque as one user message.",
+    "compatibility": "Preserves the InputRequiredResult fast path and treats strings, bytes, bytearrays and mappings as one item. The existing message conversion and validation loop remains unchanged.",
+    "boundaries": "The tests cover a synchronous deque of two real message objects with different roles, identity and order, plus an empty async deque. Additional checks used a user-defined Sequence, mappings, strings and tuples.",
+    "residual_risk": "A custom Sequence outside the documented element types may now be iterated. The case checks local prompt conversion only."
+  },
+  "patch": "modelcontextprotocol-python-sdk-4151.patch",
+  "sha256": "3310783f9c1553be795e57e08f7b3733b5df01230e3e52012c41fb69c75f41ef"
+}

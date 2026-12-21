@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/Textualize/rich/issues/4250",
+  "number": 4250,
+  "title": "[BUG] FileProxy.write() returns 0 instead of the number of characters written",
+  "state": "OPEN",
+  "observed_at": "2026-11-30T16:37:00.917698+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/Textualize/rich/issues/4250#issuecomment-6725554320"
+    },
+    {
+      "event": "ReferencedEvent",
+      "url": "https://github.com/draarivpatel-ui/rich/commit/e5821749097d45a7597b33290035ef8ae7dd13b1"
+    }
+  ],
+  "snapshot_sha256": "45d27dbc89b7333881a2f7756adfc091c6133bcf08402e05bb8981e02d9fc17d"
+}

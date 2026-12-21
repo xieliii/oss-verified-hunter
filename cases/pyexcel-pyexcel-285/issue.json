@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/pyexcel/pyexcel/issues/285",
+  "number": 285,
+  "title": "TypeError: Object of type timedelta is not JSON serializable",
+  "state": "OPEN",
+  "observed_at": "2026-12-21T02:40:57.612480+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [],
+  "snapshot_sha256": "2e9f996dbf5453db8cc14682ddb35dd0cab8fb651a4f4b3f8adc91b44ee3da66"
+}

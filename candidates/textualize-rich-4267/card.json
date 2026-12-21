@@ -1,0 +1,92 @@
+{
+  "url": "https://github.com/Textualize/rich/issues/4267",
+  "base": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+  "red": {
+    "passed": 4,
+    "skipped": 0,
+    "failures": [
+      "test_issue_4267::test_alias_with_an_existing_selector[emoji-\\ufe0f]",
+      "test_issue_4267::test_alias_with_an_existing_selector[text-\\ufe0e]",
+      "test_issue_4267::test_explicit_selector_replaces_the_embedded_default",
+      "test_issue_4267::test_explicit_variant_and_style_boundaries",
+      "test_issue_4267::test_tagged_markup_respects_emoji_variant[emoji-True-:warning:-\\u26a0\\ufe0f]",
+      "test_issue_4267::test_tagged_markup_respects_emoji_variant[text-True-:warning:-\\u26a0\\ufe0e]"
+    ],
+    "errors": [],
+    "matched": [
+      "test_issue_4267::test_tagged_markup_respects_emoji_variant[emoji-True-:warning:-\\u26a0\\ufe0f]"
+    ],
+    "signatures": [
+      "0ad211d15ea995c6f6de01cd183c4aae31ebac10bc64cc33e41e7a173e9b2446",
+      "3424c7b2648dbf16b40299a4cb8203889410041d7d83b35360a4e2e7431df656",
+      "41d06a3ebcb970fcdfb663c3d56551c395871551a5461fe18d664ccbb93a6652",
+      "524c44532ff8b2c6ab8e1580be20063efc9acab7ea61c3c07b01fd4e24255fb5",
+      "b4e831f998ddb66c6f9c1be9d59bcfcaf317237e5584068e55f4ee6bc0fd0e5a",
+      "e42b47f582e26c420663d89170058a89e20e703100b5ceb646b649368ba800a1"
+    ],
+    "tests": 10
+  },
+  "status": "accepted",
+  "attempts": 2,
+  "green": {
+    "passed": 10,
+    "skipped": 0,
+    "failures": [],
+    "errors": [],
+    "matched": [],
+    "signatures": [],
+    "tests": 10
+  },
+  "regression": {
+    "passed": 240,
+    "skipped": 0,
+    "failures": [],
+    "errors": [],
+    "matched": [],
+    "signatures": [],
+    "tests": 240
+  },
+  "checks": [
+    [
+      "black",
+      "--check",
+      "."
+    ],
+    [
+      "mypy",
+      "-p",
+      "rich",
+      "--no-incremental"
+    ],
+    [
+      "isort",
+      "--check-only",
+      "--profile",
+      "black",
+      "rich/markup.py",
+      "tests/test_issue_4267.py",
+      "rich/_emoji_replace.py"
+    ]
+  ],
+  "critic": {
+    "score": 100,
+    "reasons": [],
+    "added": 10,
+    "removed": 4,
+    "files": [
+      "rich/_emoji_replace.py",
+      "rich/markup.py"
+    ]
+  },
+  "review": {
+    "reviewer": "OpenAI Codex, separate review of the earlier local patch",
+    "decision": "accept",
+    "fingerprint": "f2f30f8a57d50b54400ba13287c1d2e578ecf1a11bd90dcfbd5d484512ee82ca",
+    "root_cause": "The tagged path omitted the chosen default, and the replacement helper appended presentation selectors even when an alias already ended in one.",
+    "compatibility": "Use the existing replacement helper for both paths. When a variant is requested, replace only a trailing presentation selector. Preserve internal selectors and keep the default bytes when no variant is requested.",
+    "boundaries": "Test text and emoji variants, disabled replacement, local overrides, styled offsets, untagged output and an alias containing a joiner and a final selector.",
+    "residual_risk": "The helper also fixes duplicate selectors in untagged text and explicit suffixes. The Emoji constructor and visual rendering by individual terminals are outside this patch."
+  },
+  "patch": "textualize-rich-4267.patch",
+  "sha256": "d4969c1f2219f4206f695ad681543349241455c142f3a044a79b8f1d5d71cd98"
+}

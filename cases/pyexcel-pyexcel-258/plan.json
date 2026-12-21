@@ -1,0 +1,53 @@
+{
+  "repo": "pyexcel/pyexcel",
+  "number": 258,
+  "base": "481c616e7e734e2731b0cd15c82de8f95d0e2cc4",
+  "python": "3.12",
+  "test_path": "tests/test_issue_258.py",
+  "failure": "At index 0 diff: ['mug', 2] != ['item', 'quantity']",
+  "regression": [
+    "tests/test_book.py",
+    "tests/test_multiple_sheets.py",
+    "tests/test_sheet_attributes.py",
+    "tests/test_sheets.py",
+    "tests/test_sheet.py",
+    "tests/test_iterator.py",
+    "tests/test_book_stream.py"
+  ],
+  "checks": [
+    [
+      "black",
+      "--check",
+      "-l",
+      "79",
+      "pyexcel/internal/sheets/matrix.py",
+      "tests/test_issue_258.py"
+    ],
+    [
+      "isort",
+      "--check-only",
+      "pyexcel/internal/sheets/matrix.py",
+      "tests/test_issue_258.py"
+    ],
+    [
+      "flake8",
+      "--exclude=.moban.d,docs,setup.py",
+      "--builtins=unicode,xrange,long",
+      "."
+    ]
+  ],
+  "source_files": [
+    "pyexcel/internal/sheets/matrix.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "{python}",
+      "-r",
+      "{case}/requirements.txt"
+    ]
+  ]
+}

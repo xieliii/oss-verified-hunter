@@ -1,0 +1,48 @@
+{
+  "repo": "pyexcel/pyexcel",
+  "number": 285,
+  "base": "481c616e7e734e2731b0cd15c82de8f95d0e2cc4",
+  "python": "3.12",
+  "test_path": "tests/test_issue_285.py",
+  "failure": "TypeError: Object of type timedelta is not JSON serializable",
+  "regression": [
+    "tests/test_timedelta_format.py",
+    "tests/test_formatters.py",
+    "tests/test_renderer.py"
+  ],
+  "checks": [
+    [
+      "black",
+      "--check",
+      "-l",
+      "79",
+      "pyexcel/internal/sheets/formatters.py",
+      "tests/test_issue_285.py"
+    ],
+    [
+      "isort",
+      "--check-only",
+      "pyexcel/internal/sheets/formatters.py",
+      "tests/test_issue_285.py"
+    ],
+    [
+      "flake8",
+      "pyexcel/internal/sheets/formatters.py",
+      "tests/test_issue_285.py"
+    ]
+  ],
+  "source_files": [
+    "pyexcel/internal/sheets/formatters.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "{python}",
+      "-r",
+      "{case}/requirements.txt"
+    ]
+  ]
+}

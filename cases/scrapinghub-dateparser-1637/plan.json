@@ -1,0 +1,51 @@
+{
+  "repo": "scrapinghub/dateparser",
+  "number": 1637,
+  "base": "991a2b7e4e590918e9196518e85097f752fca7a9",
+  "python": "3.12",
+  "test_path": "tests/test_issue_1637.py",
+  "failure": "At index 0 diff: ('May', datetime.datetime(2020, 5, 15, 0, 0)) != ('5 May 2020', datetime.datetime(2020, 5, 5, 0, 0))",
+  "regression": [
+    "tests/test_search.py",
+    "tests/test_search_quantity_splits.py",
+    "tests/test_search_time_span_timezone.py",
+    "tests/test_search_unparsed_word_runs.py",
+    "tests/test_search_bracket_runs.py"
+  ],
+  "checks": [
+    [
+      "ruff",
+      "check",
+      "dateparser/search/search.py",
+      "tests/test_issue_1637.py"
+    ],
+    [
+      "ruff",
+      "format",
+      "--check",
+      "dateparser/search/search.py",
+      "tests/test_issue_1637.py"
+    ],
+    [
+      "mypy",
+      "dateparser",
+      "dateparser_cli",
+      "dateparser_scripts",
+      "tests"
+    ]
+  ],
+  "source_files": [
+    "dateparser/search/search.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "{python}",
+      "-r",
+      "{case}/requirements.txt"
+    ]
+  ]
+}

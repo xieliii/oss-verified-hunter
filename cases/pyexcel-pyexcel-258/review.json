@@ -1,0 +1,9 @@
+{
+  "reviewer": "OpenAI Codex, independent review of the sheet combination change",
+  "decision": "accept",
+  "fingerprint": "bcdda01293e9106fda98b1b76e9f82e98a70c8eeb5aa8345c13dd4b261d2e62e",
+  "root_cause": "Naming a row removes it from the data array. Passing only the array to Book dropped the separate labels of both Sheet operands.",
+  "compatibility": "Book.load_from_sheets accepts Sheet instances. Build a new sheet with copied names, keeping the existing data-copy choices for + and += and the original plain-Matrix path. Clone and Book operators stay untouched.",
+  "boundaries": "Named column lookup after addition, a real XLSX save/read, duplicate names, empty header-only sheet, row and column labels together, and independent copies are covered.",
+  "residual_risk": "Only Sheet and Matrix as the left operand are covered. Constructing a new Sheet does not preserve custom subclass attributes. A Book as the right operand still follows its existing to_dict conversion."
+}

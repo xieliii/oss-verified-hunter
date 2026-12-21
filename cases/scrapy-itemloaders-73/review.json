@@ -1,0 +1,9 @@
+{
+  "reviewer": "OpenAI Codex, second review after testing custom input processors",
+  "decision": "reject",
+  "fingerprint": "06cea16fba5cda71002964398b406edd43c0ef8ba019b75fb8be3d32466e8a9b",
+  "root_cause": "The input processor can unwrap [0] or [False] to a scalar. Testing that result for truth before normalizing it discards a valid value.",
+  "compatibility": "The change retains zero and False, but also creates fields for empty strings and dictionaries returned by custom processors. The original implementation omitted those fields.",
+  "boundaries": "TakeFirst covers integer zero and False by identity, replacement and no-result behavior. A false-valued scalar from a custom input processor, including an empty string, is retained as a scalar.",
+  "residual_risk": "There is no agreed upstream contract for these other falsy scalar results. The new behavior would be observable and the maintainer deferred the same question on PR 128."
+}

@@ -1,0 +1,87 @@
+{
+  "url": "https://github.com/pyexcel/pyexcel/issues/258",
+  "base": "481c616e7e734e2731b0cd15c82de8f95d0e2cc4",
+  "red": {
+    "passed": 1,
+    "skipped": 0,
+    "failures": [
+      "tests.test_issue_258::test_adding_sheets_keeps_names_for_followup_processing",
+      "tests.test_issue_258::test_adding_sheets_saves_both_header_rows",
+      "tests.test_issue_258::test_duplicate_sheet_names_do_not_alias_labels",
+      "tests.test_issue_258::test_in_place_addition_keeps_both_axes_and_empty_headers"
+    ],
+    "errors": [],
+    "matched": [
+      "tests.test_issue_258::test_adding_sheets_saves_both_header_rows"
+    ],
+    "signatures": [
+      "04dc8072eacf0f4143b2074dd3b8c8505e18cf1cb2de4dd0ca5a9dc482b7fa30",
+      "71fc08317f663086926c28a0744456e67be87c0906ee10994b0d52a65a5abed2",
+      "ec744cb16bebe978e2ae62cc32dea70dce6b5f23603e672cde6999d1eafe5be7",
+      "fc2846c899599dfdb8379987470853cae121452e7544d7ca22a8bd76d14f1bdc"
+    ],
+    "tests": 5
+  },
+  "status": "accepted",
+  "attempts": 1,
+  "green": {
+    "passed": 5,
+    "skipped": 0,
+    "failures": [],
+    "errors": [],
+    "matched": [],
+    "signatures": [],
+    "tests": 5
+  },
+  "regression": {
+    "passed": 167,
+    "skipped": 0,
+    "failures": [],
+    "errors": [],
+    "matched": [],
+    "signatures": [],
+    "tests": 167
+  },
+  "checks": [
+    [
+      "black",
+      "--check",
+      "-l",
+      "79",
+      "pyexcel/internal/sheets/matrix.py",
+      "tests/test_issue_258.py"
+    ],
+    [
+      "isort",
+      "--check-only",
+      "pyexcel/internal/sheets/matrix.py",
+      "tests/test_issue_258.py"
+    ],
+    [
+      "flake8",
+      "--exclude=.moban.d,docs,setup.py",
+      "--builtins=unicode,xrange,long",
+      "."
+    ]
+  ],
+  "critic": {
+    "score": 100,
+    "reasons": [],
+    "added": 19,
+    "removed": 3,
+    "files": [
+      "pyexcel/internal/sheets/matrix.py"
+    ]
+  },
+  "review": {
+    "reviewer": "OpenAI Codex, independent review of the sheet combination change",
+    "decision": "accept",
+    "fingerprint": "bcdda01293e9106fda98b1b76e9f82e98a70c8eeb5aa8345c13dd4b261d2e62e",
+    "root_cause": "Naming a row removes it from the data array. Passing only the array to Book dropped the separate labels of both Sheet operands.",
+    "compatibility": "Book.load_from_sheets accepts Sheet instances. Build a new sheet with copied names, keeping the existing data-copy choices for + and += and the original plain-Matrix path. Clone and Book operators stay untouched.",
+    "boundaries": "Named column lookup after addition, a real XLSX save/read, duplicate names, empty header-only sheet, row and column labels together, and independent copies are covered.",
+    "residual_risk": "Only Sheet and Matrix as the left operand are covered. Constructing a new Sheet does not preserve custom subclass attributes. A Book as the right operand still follows its existing to_dict conversion."
+  },
+  "patch": "pyexcel-pyexcel-258.patch",
+  "sha256": "17b30bbe04f52a08be1b76467a6a06b5df10dae0f143b9662edee7e0995ba1b7"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://github.com/astanin/python-tabulate/issues/231",
+  "number": 231,
+  "title": "SEPARATING_LINE feature doesn't work when the requested format pads columns",
+  "state": "OPEN",
+  "observed_at": "2026-12-21T02:33:00.496967+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "ReferencedEvent",
+      "url": "https://github.com/jeromegit/python-tabulate/commit/af40a322d6b889c9c1c2e5161a004c389401e754"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/astanin/python-tabulate/issues/231#issuecomment-1365940939"
+    },
+    {
+      "event": "ReferencedEvent",
+      "url": "https://github.com/astanin/python-tabulate/commit/8a269938678629b70cec4116701c4270da017979"
+    }
+  ],
+  "snapshot_sha256": "e7bbf154bbf8e018dd91f22f0b9132a01b761c1e6738bf9f13cf25a701ce4da2"
+}

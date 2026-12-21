@@ -1,0 +1,21 @@
+{
+  "url": "https://github.com/astanin/python-tabulate/issues/315",
+  "number": 315,
+  "title": "[bug] Error if trying to render a table with no rows using maxcolwidths",
+  "state": "OPEN",
+  "observed_at": "2026-12-21T02:31:37.346783+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/astanin/python-tabulate/issues/315#issuecomment-1976317289"
+    },
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/astanin/python-tabulate/issues/315#issuecomment-5545545855"
+    }
+  ],
+  "snapshot_sha256": "b476c0077b86af084662829804bdd4354eb1c4f653e9f1c160df0283d40106eb"
+}

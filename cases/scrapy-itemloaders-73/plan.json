@@ -1,0 +1,56 @@
+{
+  "repo": "scrapy/itemloaders",
+  "number": 73,
+  "base": "02e59bb384c2385bc3366db0d5e240fae5b0828b",
+  "python": "3.12",
+  "test_path": "tests/test_issue_73.py",
+  "failure": "assert {} == {'field':",
+  "regression": [
+    "tests/test_base_loader.py",
+    "tests/test_processors.py",
+    "tests/test_output_processor.py",
+    "tests/test_utils_misc.py",
+    "tests/test_nested_loader.py",
+    "tests/test_nested_items.py"
+  ],
+  "checks": [
+    [
+      "ruff",
+      "check",
+      "itemloaders/__init__.py",
+      "tests/test_issue_73.py"
+    ],
+    [
+      "ruff",
+      "format",
+      "--check",
+      "itemloaders/__init__.py",
+      "tests/test_issue_73.py"
+    ],
+    [
+      "mypy",
+      "itemloaders",
+      "tests"
+    ],
+    [
+      "pylint",
+      "docs",
+      "itemloaders",
+      "tests"
+    ]
+  ],
+  "source_files": [
+    "itemloaders/__init__.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "{python}",
+      "-r",
+      "{case}/requirements.txt"
+    ]
+  ]
+}

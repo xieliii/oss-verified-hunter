@@ -1,0 +1,9 @@
+{
+  "reviewer": "OpenAI Codex, separate review of the earlier local patch",
+  "decision": "accept",
+  "fingerprint": "f2f30f8a57d50b54400ba13287c1d2e578ecf1a11bd90dcfbd5d484512ee82ca",
+  "root_cause": "The tagged path omitted the chosen default, and the replacement helper appended presentation selectors even when an alias already ended in one.",
+  "compatibility": "Use the existing replacement helper for both paths. When a variant is requested, replace only a trailing presentation selector. Preserve internal selectors and keep the default bytes when no variant is requested.",
+  "boundaries": "Test text and emoji variants, disabled replacement, local overrides, styled offsets, untagged output and an alias containing a joiner and a final selector.",
+  "residual_risk": "The helper also fixes duplicate selectors in untagged text and explicit suffixes. The Emoji constructor and visual rendering by individual terminals are outside this patch."
+}

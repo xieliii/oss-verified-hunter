@@ -1,0 +1,9 @@
+{
+  "reviewer": "OpenAI Codex, separate review of the earlier local patch",
+  "decision": "accept",
+  "fingerprint": "283d1a9b4a1151c1590bf1a114e1763436e3d0ae61b394f92613d1e2d19eb582",
+  "root_cause": "FileProxy.write rebinds text to the remaining input while splitting lines, then reports the length of the exhausted remainder.",
+  "compatibility": "The original type check precedes len. The decoder, buffering, line splitting, flush and exception paths are unchanged.",
+  "boundaries": "Empty, non-ASCII, trailing newline, multiple writes spanning a line, multiple lines and a buffered tail are exercised. Upstream tests cover invalid bytes.",
+  "residual_risk": "A caller working around the old zero return will observe the corrected character count. The return value does not imply a flush."
+}

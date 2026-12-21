@@ -1,0 +1,42 @@
+{
+  "repo": "tqdm/tqdm",
+  "number": 1575,
+  "base": "58cfdc637a73d96aa9b0869438727e6eb1e47585",
+  "python": "3.12",
+  "test_path": "tests/tests_issue_1575.py",
+  "failure": "0.14285714285714285",
+  "regression": [
+    "tests/tests_tqdm.py",
+    "tests/tests_utils.py"
+  ],
+  "checks": [
+    [
+      "flake8",
+      "-j",
+      "2",
+      "tqdm/std.py",
+      "tests/tests_issue_1575.py"
+    ],
+    [
+      "isort",
+      "--check-only",
+      "--diff",
+      "tqdm/std.py",
+      "tests/tests_issue_1575.py"
+    ]
+  ],
+  "source_files": [
+    "tqdm/std.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "{python}",
+      "-r",
+      "{case}/requirements.txt"
+    ]
+  ]
+}

@@ -1,0 +1,18 @@
+diff --git a/itemloaders/__init__.py b/itemloaders/__init__.py
+index 071f13b..7d20694 100644
+--- a/itemloaders/__init__.py
++++ b/itemloaders/__init__.py
+@@ -264,10 +264,10 @@ class ItemLoader:
+ 
+     def _add_value(self, field_name: str, value: Any) -> None:
+         value = arg_to_iter(value)
+-        processed_value = self._process_input_value(field_name, value)
+-        if processed_value:
++        values = arg_to_iter(self._process_input_value(field_name, value))
++        if values:
+             self._values.setdefault(field_name, [])
+-            self._values[field_name] += arg_to_iter(processed_value)
++            self._values[field_name] += values
+ 
+     def _replace_value(self, field_name: str, value: Any) -> None:
+         self._values.pop(field_name, None)

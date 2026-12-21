@@ -1,0 +1,8 @@
+markdown-it-py==4.2.0
+pygments==2.21.0
+attrs==26.1.0
+pytest==9.2.0
+mypy==2.4.1
+black==26.10.1
+typing-extensions==4.16.0
+isort==5.12.0

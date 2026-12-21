@@ -1,0 +1,22 @@
+{
+  "url": "https://github.com/pyexcel/pyexcel/issues/258",
+  "number": 258,
+  "title": "How can I maintain column headers when adding all sheets to a book?",
+  "state": "OPEN",
+  "observed_at": "2026-12-21T02:40:57.612707+00:00",
+  "linked_prs": [],
+  "closing_prs": [
+    {
+      "url": "https://github.com/pyexcel/pyexcel/pull/315",
+      "state": "CLOSED"
+    }
+  ],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/pyexcel/pyexcel/issues/258#issuecomment-7368145837"
+    }
+  ],
+  "snapshot_sha256": "0cb59f6f5dca4323fcb3b93e8c2b7baf744b4b5f0fa698daa8082dca4e4a434e"
+}

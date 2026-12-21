@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/astanin/python-tabulate/issues/230",
+  "number": 230,
+  "title": "Incorrect row width when using SEPARATING_LINE with some table formats",
+  "state": "OPEN",
+  "observed_at": "2026-12-21T02:31:37.558576+00:00",
+  "linked_prs": [],
+  "closing_prs": [],
+  "timeline_complete": true,
+  "timeline": [
+    {
+      "event": "IssueComment",
+      "url": "https://github.com/astanin/python-tabulate/issues/230#issuecomment-2515755777"
+    }
+  ],
+  "snapshot_sha256": "602449f8d6d32a8107bc8e9a29a32ce9bdcabeb20bfa70028c0960fdf52d8383"
+}

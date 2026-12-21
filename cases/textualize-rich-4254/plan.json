@@ -1,0 +1,46 @@
+{
+  "repo": "Textualize/rich",
+  "number": 4254,
+  "base": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+  "python": "3.12",
+  "test_path": "tests/test_issue_4254.py",
+  "failure": "press q to quit",
+  "regression": [
+    "tests/test_panel.py"
+  ],
+  "checks": [
+    [
+      "black",
+      "--check",
+      "."
+    ],
+    [
+      "mypy",
+      "-p",
+      "rich",
+      "--no-incremental"
+    ],
+    [
+      "isort",
+      "--check-only",
+      "--profile",
+      "black",
+      "rich/panel.py",
+      "tests/test_issue_4254.py"
+    ]
+  ],
+  "source_files": [
+    "rich/panel.py"
+  ],
+  "install": [
+    [
+      "uv",
+      "pip",
+      "install",
+      "--python",
+      "{python}",
+      "-r",
+      "{case}/requirements.txt"
+    ]
+  ]
+}

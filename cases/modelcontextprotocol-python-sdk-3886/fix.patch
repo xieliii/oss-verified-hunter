@@ -1,0 +1,47 @@
+diff --git a/src/mcp/server/mcpserver/utilities/func_metadata.py b/src/mcp/server/mcpserver/utilities/func_metadata.py
+index 37558cf..1dbc703 100644
+--- a/src/mcp/server/mcpserver/utilities/func_metadata.py
++++ b/src/mcp/server/mcpserver/utilities/func_metadata.py
+@@ -3,6 +3,9 @@ import inspect
+ import json
+ import sys
+ from collections.abc import Awaitable, Callable, Sequence
++from datetime import date
++from decimal import Decimal
++from enum import Enum
+ from itertools import chain
+ from types import NoneType
+ from typing import Annotated, Any, NotRequired, Union, cast, get_args, get_origin
+@@ -354,7 +357,7 @@ def func_metadata(
+             If structured, creates a Pydantic model for the function's result based on its annotation.
+             Supports various return types:
+             - BaseModel subclasses (used directly)
+-            - Primitive types (str, int, float, bool, bytes, None) - wrapped in a
++            - Scalars (str, int, float, bool, bytes, None, date, Decimal, enums) - wrapped in a
+                 model with a 'result' field
+             - TypedDict - used directly
+             - Dataclasses and other annotated classes - converted to Pydantic models
+@@ -591,8 +594,21 @@ def _create_output_model(original_annotation: Any, type_expr: Any, func_name: st
+         elif type_annotation is dict:
+             model = dict[str, Any]
+ 
+-        # Case 4: Primitive types and bare collections that need wrapping
+-        elif type_annotation in (str, int, float, bool, bytes, type(None), list, tuple, set, frozenset):
++        # Case 4: Scalar types and bare collections that need wrapping
++        elif type_annotation in (
++            str,
++            int,
++            float,
++            bool,
++            bytes,
++            type(None),
++            date,
++            Decimal,
++            list,
++            tuple,
++            set,
++            frozenset,
++        ) or issubclass(type_annotation, Enum):
+             model = _create_wrapped_model(func_name, original_annotation)
+             wrap_output = True
+ 
