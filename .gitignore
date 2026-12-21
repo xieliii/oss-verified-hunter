@@ -16,5 +16,7 @@ dist/
 .out/
 cases/*/logs/
 cases/*/exploration.jsonl
+cases/*/disposition.json
+cases/*/observation.json
 evidence/harvest/
 evidence/triage.json

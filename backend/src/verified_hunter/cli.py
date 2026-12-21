@@ -6,14 +6,20 @@ import sys
 from pathlib import Path
 
 from .adapters import Adapters
-from .harvest import DEFAULT_REPOS, harvest
+from .harvest import DEFAULT_REPOS, harvest, save_json
 from .pipeline import run
-from .plan import GateError, Plan
+from .plan import GateError, Plan, object_at
+from .report import report, snapshot
 
 
 def parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="verified-hunter", description=__doc__)
     actions = p.add_subparsers(dest="action", required=True)
+    summary = actions.add_parser("report", help="Recheck evidence and count unique experiments")
+    summary.add_argument("--triage", type=Path, required=True)
+    summary.add_argument("--runs", type=Path, required=True)
+    summary.add_argument("--cases", type=Path, default=Path("cases"))
+    summary.add_argument("--output", type=Path, required=True, help="New report directory")
     collect = actions.add_parser("harvest", help="Rank public issues using read-only queries")
     collect.add_argument("repos", nargs="*")
     collect.add_argument("--limit", type=int, default=35)
@@ -50,6 +56,14 @@ def parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = parser().parse_args(argv)
     try:
+        if args.action == "report":
+            scan = snapshot(object_at(args.triage))
+            summary = report(scan, args.runs, args.cases)
+            args.output.mkdir(parents=True, exist_ok=False)
+            save_json(args.output / "scan.json", scan)
+            save_json(args.output / "funnel.json", summary)
+            print(json.dumps({k: v for k, v in summary.items() if k != "experiments"}))
+            return 0
         if args.action == "harvest":
             repos = args.repos if args.include else args.repos or DEFAULT_REPOS
             data = harvest(repos, args.limit, args.output, include=args.include)

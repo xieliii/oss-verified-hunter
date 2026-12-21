@@ -11,6 +11,7 @@ from verified_hunter.harvest import (
     classify,
     evaluate,
     harvest,
+    inspect_issue,
     issue_links,
     payload,
     save_json,
@@ -64,6 +65,29 @@ def event(issue, node):
 
 
 class HarvesterTests(unittest.TestCase):
+    def test_current_conversation_layout(self):
+        issue = detail()
+        del issue["timelineItems"]
+        issue["conversation"] = {
+            "complete": True,
+            "reason": "exhausted",
+            "withheldItemTypes": [],
+            "commentContinuation": None,
+            "activityContinuation": None,
+            "entries": [{"comment": {"__typename": "IssueComment", "body": "Tested locally"}}],
+            "activity": {"exhausted": True, "rows": [], "subjects": []},
+        }
+        self.assertEqual(inspect_issue(URL, {URL: page(issue)}.__getitem__)["status"], "eligible")
+        issue["conversation"]["withheldItemTypes"] = ["IssueComment"]
+        self.assertEqual(inspect_issue(URL, {URL: page(issue)}.__getitem__)["status"], "deferred")
+        for address in ("https://example.org/issues/7", "https://github.com/../repo/issues/7"):
+            with self.assertRaises(ValueError):
+                inspect_issue(address, {}.__getitem__)
+
+    def test_skip_unrelated_json_scripts(self):
+        prefix = '<script type="application/json">[]</script><script type="application/json">bad</script>'
+        self.assertEqual(payload(prefix + html("test", {"active": True}), "test"), {"active": True})
+
     def test_request_log_records_real_get_and_http_failure(self):
         class FixturePage(BaseHTTPRequestHandler):
             def do_GET(self):

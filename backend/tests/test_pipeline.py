@@ -13,6 +13,7 @@ from verified_hunter.cli import main
 from verified_hunter.harvest import save_json
 from verified_hunter.pipeline import run
 from verified_hunter.plan import GateError, Plan, digest, object_at
+from verified_hunter.report import evidence
 from verified_hunter.workspace import git
 
 BUG = "def price(quantity):\n    return quantity or 1\n"
@@ -135,6 +136,12 @@ def test_proposal_rejections_then_complete_export(experiment):
     assert result["regression"]["passed"] == 1
     bundle = folder / result["patch"]
     assert object_at(folder / "card.json")["sha256"] == digest(bundle.read_bytes())
+    record = evidence(folder, Plan.read(case))
+    assert record["patch_sha256"] == digest(bundle.read_bytes())
+    assert not any(item in json.dumps(record) for item in [str(repo), str(case), str(folder)])
+    (folder / "logs/red-1.log").write_text("incomplete")
+    with pytest.raises(GateError, match="Changed log"):
+        evidence(folder, Plan.read(case))
     assert git(repo, "apply", "--check", str(bundle)) == b""
     git(repo, "apply", str(bundle))
     assert (repo / "shop.py").read_text() == FIX
